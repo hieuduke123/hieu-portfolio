@@ -1,365 +1,209 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="vi">
 <head>
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Portfolio</title>
-  <link rel="stylesheet" href="./style1.css" />
-  <link rel="stylesheet" href="./mediaqueries1.css" />
-
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-  <link rel="stylesheet" href="./font-awesome/css/font-awesome.css">
-
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f5f0">
+  <title>ViVi Huỳnh &amp; Cloudy | Đức Hiếu</title>
+  <meta name="description" content="Ấn phẩm dịch vụ &amp; video">
+  <link rel="icon" href="../portfolio/favicon.svg">
+  <link rel="stylesheet" href="../portfolio/style.css">
+  <script defer src="../portfolio/main.js"></script>
 </head>
-
-<body>
-  <nav id="desktop-nav">
-    <div class="logo" onclick="location.href='https://hieuduke123.github.io/hieu-portfolio'">My Portfolio</div>
+<body class="case" id="home">
+<header>
+    <a class="brand" href="../index.html#home" aria-label="Đức Hiếu"><svg class="logo" viewBox="0 0 91 40" fill="currentColor" aria-label="Đức Hiếu" role="img">
+    <g transform="translate(11 1) skewX(-14)" fill-rule="evenodd"><path d="M0 0H17Q34 0 34 19T17 38H0ZM12 10V28H16Q22 28 22 19T16 10ZM36 0h12v14h9V0h12v38H57V24h-9v14H36Z"/><path d="M-4 16H16V22H-4Z"/></g>
+    <circle cx="80" cy="32.5" r="6.5" fill="var(--red)"/>
+  </svg></a>
+    <nav id="main-nav" aria-label="Menu">
+      <a href="../index.html#home"><span data-en="Home">Trang chủ</span></a>
+      <a href="../index.html#projects"><span data-en="Work">Dự án</span></a>
+      <a href="../index.html#about"><span data-en="About">Giới thiệu</span></a>
+      <a href="../index.html#myProcess"><span data-en="Process">Quy trình</span></a>
+    </nav>
+    <div class="actions">
+      <button type="button" class="locale" lang="en" aria-label="Switch to English">EN</button>
+      <a class="pill" href="#contact"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg> <span data-en="Contact">Liên hệ</span></a>
+      <button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+    </div>
+  </header>
+<main data-gallery>
+  <section class="lead paper pad" id="about1">
     <div>
-      <ul class="nav-links">
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
-  <nav id="hamburger-nav">
-    <div class="logo" onclick="location.href='https://hieuduke123.github.io/hieu-portfolio'">My Portfolio</div>
-    <div class="hamburger-menu">
-      <div class="hamburger-icon" onclick="toggleMenu()">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-      <div class="menu-links">
-        <li><a href="https://hieuduke123.github.io/hieu-portfolio/project/big_project.html"
-            onclick="toggleMenu()">Project 1</a></li>
-        <li><a href="https://hieuduke123.github.io/hieu-portfolio/project/hclub.html" onclick="toggleMenu()">Project
-            2</a></li>
-        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+      <div class="kicker"><svg viewBox="0 0 40 40" class="spark" fill="none" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M34 6 6 34" stroke="currentColor" stroke-width="7.2"/></svg><span data-en="Beauty">Làm đẹp</span> · 06 / 06</div>
+      <h1 class="display">ViVi Huỳnh &amp; Cloudy</h1>
+      <h2><span data-en="Print design &amp; video">Ấn phẩm dịch vụ &amp; video</span></h2>
+      <p><span data-en="I created content for ViVi Huỳnh Beauty and Cloudy Fresh Garden, from in-store service menus to opening invitations. The video work included event coverage and short edits for Facebook and TikTok.">Mình triển khai nội dung cho ViVi Huỳnh Beauty và Cloudy Fresh Garden, từ bảng dịch vụ ở cửa hàng tới thiệp mời khai trương. Phần video gồm những đoạn ngắn cho Facebook, TikTok và hình ảnh ghi lại sự kiện.</span></p>
+      <div class="bio-links">
+        <a class="pill" href="#videos"><span data-en="Videos">Xem video</span> (12)</a>
+        <a class="line-link" href="https://www.facebook.com/vivihuynhspa" target="_blank" rel="noopener noreferrer">Facebook</a>
       </div>
     </div>
-  </nav>
-
-  <section id="about1">
-    <p class="section__text__p1">Details</p>
-    <h1 class="title">ViVi Huỳnh Beauty & Cloudy Fresh Garden</h1>
-    <div class="section1-container">
-      <div class="section__pic2-container">        
-        <img src="https://raw.githubusercontent.com/hieuduke123/hieu-portfolio/master/assets/project-showoff/vi%26cloudy/v1.png" alt="Project 8" class="project-pic" />
-        <img src="https://raw.githubusercontent.com/hieuduke123/hieu-portfolio/master/assets/project-showoff/vi%26cloudy/v2.png" alt="Project 8" class="project-pic" />
-      </div>   
-
-      <div class="section__pic2-container">        
-        <img src="https://raw.githubusercontent.com/hieuduke123/hieu-portfolio/master/assets/project-showoff/vi%26cloudy/v3.png" alt="Project 8" class="project-pic" />
-        <img src="https://raw.githubusercontent.com/hieuduke123/hieu-portfolio/master/assets/project-showoff/vi%26cloudy/v4.png" alt="Project 8" class="project-pic" />
-        <img src="https://raw.githubusercontent.com/hieuduke123/hieu-portfolio/master/assets/project-showoff/vi%26cloudy/v5.png" alt="Project 8" class="project-pic" />
-      </div>  
-
-      <div class="section__pic2-container">        
-        <img src="https://raw.githubusercontent.com/hieuduke123/hieu-portfolio/master/assets/project-showoff/vi%26cloudy/v6.png" alt="Project 8" class="project-pic" />
-        <img src="https://raw.githubusercontent.com/hieuduke123/hieu-portfolio/master/assets/project-showoff/vi%26cloudy/v7.png" alt="Project 8" class="project-pic" />
-      </div>  
-
-      <div class="section__pic2-container">        
-        <img src="https://raw.githubusercontent.com/hieuduke123/hieu-portfolio/master/assets/project-showoff/vi%26cloudy/cl1.png" alt="Project 8" class="project-pic" />
-        <img src="https://raw.githubusercontent.com/hieuduke123/hieu-portfolio/master/assets/project-showoff/vi%26cloudy/cl2.png" alt="Project 8" class="project-pic" />
-      </div>  
-       <div class="section__pic2-container">        
-        <img src="https://raw.githubusercontent.com/hieuduke123/hieu-portfolio/master/assets/project-showoff/vi%26cloudy/cl3.png" alt="Project 8" class="project-pic" />
-        <img src="https://raw.githubusercontent.com/hieuduke123/hieu-portfolio/master/assets/project-showoff/vi%26cloudy/cl4.png" alt="Project 8" class="project-pic" />
-      </div>  
-
-      <div class="about-details-container">
-        <div class="text-container">
-          <h2 style="margin-top: 10px;">Work done in the project</h2>
-        <ul>
-          <li>Make a marketing plan for the Social platform</li>
-          <li>Write content and manage the Facebook fan page, Tiktok, Youtube channel</li>
-          <li>Come up with concept ideas every month</li>
-          <li>Design poster publications, Menu, standees, and QR code,...</li>
-          <li>Edit Viral Short Video for Facebook and TikTok</li>
-          <li>Event Videography – Shooting and producing videos for events</li>
-          <li>Implemented SEO campaigns for Google Maps to optimize business visibility</li>
-        </ul>
-
-        </div>
-      </div>
-    </div>
-    <div class="section2-container">
-      <h1 class="title">Project overview</h1>
-      <div class="section__pj-container1">        
-        <img src="https://raw.githubusercontent.com/hieuduke123/hieu-portfolio/master/assets/project-showoff/vicivivi1.png" alt="Profile picture" class="project-pic" />        
-<img src="https://raw.githubusercontent.com/hieuduke123/hieu-portfolio/master/assets/project-showoff/vicivivi2.png" alt="Profile picture" class="project-pic" />        
-       
-      </div>    
-      <div class="section__pj-container1">      
-         <img src="https://raw.githubusercontent.com/hieuduke123/hieu-portfolio/master/assets/project-showoff/vicivivi3.png" alt="Profile picture" class="project-pic" />               
-        <img src="https://raw.githubusercontent.com/hieuduke123/hieu-portfolio/master/assets/project-showoff/vicivivi4.png" alt="Profile picture" class="project-pic" />        
-          
-      </div>  
-
-
-    </div>
-    <div class="about-details-container">
-      <div class="text-container">
-        <h2>Project information</h2>
-        <ul>
-          <li>11k Followers on Facebook: "Vi Vi Huỳnh" </li>
-          <li>991 Followers on Facebook: "Huỳnh Hoài Vi Vi" </li>
-          <li>214 Followers on Facebook: "Cloudy Fresh Garden" </li>
-          <li>8281 Likes, 296 Followers on TikTok: "Vi Vi Huỳnh Spa Toàn Diện"</li>
-          <li>4667 Likes, 1500 Followers on TikTok: "vivihuynhdaily"</li>
-          <li>5 Stars on Google maps: "Dreamers Spa Giảm Béo By ViVi Huỳnh"</li>
-        </ul>
-      </div>
-    </div>
-   
+    <a data-zoom href="../assets/project-showoff/vi%26cloudy/cl4.png"><img fetchpriority="high" src="../assets/project-showoff/vi%26cloudy/cl4.png" width="2266" height="1134" alt="Thiệp mời khai trương Cloudy Fresh Garden" data-en-alt="Cloudy Fresh Garden opening invitation"></a>
   </section>
-
-  <!-- Video clip -->
-
-  <section id="videos">
-    <p class="section__text__p1">Browse My Recent</p>
-    <h1 class="title">Video</h1>
-    <div class="video-details-container">
-
-      <!-- Video số 1.0 -->
-      <div class="about1-containers">
-        <div class="details-container color-container">
-          <div class="article-container">
-            <iframe class="project-video"
-              src="https://drive.google.com/file/d/1yIgEX8OyWNd9V7B-fxguzNGIHmUDG19N/preview" frameborder="0"
-              allowfullscreen width="640" height="480" allow="autoplay"></iframe>
-          </div>
-          <h2 class="experience-sub-title project-title">Product & Service</h2>
-          <p>2k6 Views</p>
-          <div class="btn-container">
-            <button class="btn btn-color-2 video-btn"
-              onclick="location.href='https://www.facebook.com/reel/2339876706432829'">
-              Link
-            </button>
-          </div>
-        </div>
-
-         <div class="details-container color-container">
-          <div class="article-container">
-            <iframe class="project-video"
-              src="https://drive.google.com/file/d/1Jx7FWJpit_6IdPNbjkt6HRBcweT89wAl/preview" frameborder="0"
-              allowfullscreen width="640" height="480" allow="autoplay"></iframe>
-          </div>
-          <h2 class="experience-sub-title project-title">Product & Service</h2>
-          <p>2k1 Views</p>
-          <div class="btn-container">
-            <button class="btn btn-color-2 video-btn"
-              onclick="location.href='https://www.facebook.com/reel/990611043163330'">
-              Link
-            </button>
-          </div>
-        </div>
-
-
-         <div class="details-container color-container">
-          <div class="article-container">
-            <iframe class="project-video"
-              src="https://drive.google.com/file/d/14KjjelW5Vv2IfEisqD9ZdqQixOKrWYYk/preview" frameborder="0"
-              allowfullscreen width="640" height="480" allow="autoplay"></iframe>
-          </div>
-          <h2 class="experience-sub-title project-title">Product & Service</h2>
-          <p>4k7 Views</p>
-          <div class="btn-container">
-            <button class="btn btn-color-2 video-btn"
-              onclick="location.href='https://www.facebook.com/reel/1340662297210833'">
-              Link
-            </button>
-          </div>
-        </div>
-
-
-         <div class="details-container color-container">
-          <div class="article-container">
-            <iframe class="project-video"
-              src="https://drive.google.com/file/d/1pSeZMifC_H1XiboTSysjErIkw6RaM_l0/preview" frameborder="0"
-              allowfullscreen width="640" height="480" allow="autoplay"></iframe>
-          </div>
-          <h2 class="experience-sub-title project-title">Product & Service</h2>
-          <p>2k7 Views</p>
-          <div class="btn-container">
-            <button class="btn btn-color-2 video-btn"
-              onclick="location.href='https://www.facebook.com/reel/9517553038297943'">
-              Link
-            </button>
-          </div>
-        </div>
-
-      </div>
-      
-      
-      <!-- Video số 2.0 -->
-      <div class="about1-containers">
-        <div class="details-container color-container">
-          <div class="article-container">
-            <iframe class="project-video"
-              src="https://drive.google.com/file/d/12iULwdVgcgRTt_0v3d6Jn-9oxOalcR6b/preview" frameborder="0"
-              allowfullscreen width="640" height="480" allow="autoplay"></iframe>
-          </div>
-          <h2 class="experience-sub-title project-title">Event</h2>
-          <p>8k5 Views </p>
-          <div class="btn-container">
-            <button class="btn btn-color-2 video-btn"
-              onclick="location.href=' https://www.facebook.com/reel/1350647806205692'">
-              Link
-            </button>
-          </div>
-        </div>
-
-         <div class="details-container color-container">
-          <div class="article-container">
-            <iframe class="project-video"
-              src="https://drive.google.com/file/d/15sUUjA-Nh-SY-oPFrOaR2cTs_JbElJAo/preview" frameborder="0"
-              allowfullscreen width="640" height="480" allow="autoplay"></iframe>
-          </div>
-          <h2 class="experience-sub-title project-title">Event</h2>
-          <p>4k1 Views</p>
-          <div class="btn-container">
-            <button class="btn btn-color-2 video-btn"
-              onclick="location.href='https://www.facebook.com/reel/1695410104393248'">
-              Link
-            </button>
-          </div>
-        </div>
-
-         <div class="details-container color-container">
-          <div class="article-container">
-            <iframe class="project-video"
-              src="https://drive.google.com/file/d/1ZJ69nUajPoZUjazUw4cWtC_LQbfLdTSw/preview" frameborder="0"
-              allowfullscreen width="640" height="480" allow="autoplay"></iframe>
-          </div>
-          <h2 class="experience-sub-title project-title">Event</h2>
-          <p>3k6 Views</p>
-          <div class="btn-container">
-            <button class="btn btn-color-2 video-btn"
-              onclick="location.href=' https://www.facebook.com/reel/706424028930415'">
-              Link
-            </button>
-          </div>
-        </div>
-
-         <div class="details-container color-container">
-          <div class="article-container">
-            <iframe class="project-video"
-              src="https://drive.google.com/file/d/19KjAAtmgQGzcIowUTaYYRjB9VkBIUyqa/preview" frameborder="0"
-              allowfullscreen width="640" height="480" allow="autoplay"></iframe>
-          </div>
-          <h2 class="experience-sub-title project-title">Event</h2>
-          <p>2k2 Views</p>
-          <div class="btn-container">
-            <button class="btn btn-color-2 video-btn"
-              onclick="location.href='https://www.facebook.com/reel/655165013994527'">
-              Link
-            </button>
-          </div>
-        </div>
-      </div>
-
-
-      <!-- Video số 3.0 -->
-      <div class="about1-containers">
-        <div class="details-container color-container">
-          <div class="article-container">
-            <iframe class="project-video"
-              src="https://drive.google.com/file/d/1KsD5NOJEPLr8EGi8IKTjC7p1trVW-5DV/preview" frameborder="0"
-              allowfullscreen width="640" height="480" allow="autoplay"></iframe>
-          </div>
-          <h2 class="experience-sub-title project-title">Story Telling</h2>
-          <p>5k3 Views </p>
-          <div class="btn-container">
-            <button class="btn btn-color-2 video-btn"
-              onclick="location.href=' https://www.facebook.com/reel/449454358256055'">
-              Link
-            </button>
-          </div>
-        </div>
-
-         <div class="details-container color-container">
-          <div class="article-container">
-            <iframe class="project-video"
-              src="https://drive.google.com/file/d/1cDvetvhVlbHrS97am_6IEEEBNTQSxR5-/preview" frameborder="0"
-              allowfullscreen width="640" height="480" allow="autoplay"></iframe>
-          </div>
-          <h2 class="experience-sub-title project-title">Story Telling</h2>
-          <p>1,4 Million Views </p>
-          <div class="btn-container">
-            <button class="btn btn-color-2 video-btn"
-              onclick="location.href=' https://www.facebook.com/reel/3700167910277278'">
-              Link
-            </button>
-          </div>
-        </div>
-
-         <div class="details-container color-container">
-          <div class="article-container">
-            <iframe class="project-video"
-              src="https://drive.google.com/file/d/1gowspx2Y9EwOjH4veotbL5b0e_Sik3hk/preview" frameborder="0"
-              allowfullscreen width="640" height="480" allow="autoplay"></iframe>
-          </div>
-          <h2 class="experience-sub-title project-title">Story Telling</h2>
-          <p>9k9 Views </p>
-          <div class="btn-container">
-            <button class="btn btn-color-2 video-btn"
-              onclick="location.href='https://www.facebook.com/reel/1030857659021100'">
-              Link
-            </button>
-          </div>
-        </div>
-
-         <div class="details-container color-container">
-          <div class="article-container">
-            <iframe class="project-video"
-              src="https://drive.google.com/file/d/1uZcsgg4APhWxKj18LREidCHi5eq9jqWY/preview" frameborder="0"
-              allowfullscreen width="640" height="480" allow="autoplay"></iframe>
-          </div>
-          <h2 class="experience-sub-title project-title">Story Telling</h2>
-          <p>6k5 Views</p>
-          <div class="btn-container">
-            <button class="btn btn-color-2 video-btn"
-              onclick="location.href='https://www.facebook.com/reel/1217273839866065'">
-              Link
-            </button>
-          </div>
-        </div>
-      </div>
+  <section class="collection pad">
+    <h2 class="display"><span data-en="Artwork">Ấn phẩm</span></h2>
+    <div class="artwork">
+      <a data-zoom href="../assets/project-showoff/vi%26cloudy/v1.png"><img loading="lazy" src="../assets/project-showoff/vi%26cloudy/v1.png" width="600" height="1600" alt="ViVi Huỳnh &amp; Cloudy · Thiết kế 01" data-en-alt="ViVi Huỳnh &amp; Cloudy · Artwork 01"></a>
+      <a data-zoom href="../assets/project-showoff/vi%26cloudy/v2.png"><img loading="lazy" src="../assets/project-showoff/vi%26cloudy/v2.png" width="600" height="1600" alt="ViVi Huỳnh &amp; Cloudy · Thiết kế 02" data-en-alt="ViVi Huỳnh &amp; Cloudy · Artwork 02"></a>
+      <a data-zoom href="../assets/project-showoff/vi%26cloudy/v3.png"><img loading="lazy" src="../assets/project-showoff/vi%26cloudy/v3.png" width="2480" height="3508" alt="ViVi Huỳnh &amp; Cloudy · Thiết kế 03" data-en-alt="ViVi Huỳnh &amp; Cloudy · Artwork 03"></a>
+      <a data-zoom href="../assets/project-showoff/vi%26cloudy/v4.png"><img loading="lazy" src="../assets/project-showoff/vi%26cloudy/v4.png" width="1414" height="2000" alt="Bảng giá chăm sóc tóc ViVi Huỳnh" data-en-alt="ViVi Huỳnh hair care menu"></a>
+      <a data-zoom href="../assets/project-showoff/vi%26cloudy/v5.png"><img loading="lazy" src="../assets/project-showoff/vi%26cloudy/v5.png" width="1414" height="2000" alt="ViVi Huỳnh &amp; Cloudy · Thiết kế 05" data-en-alt="ViVi Huỳnh &amp; Cloudy · Artwork 05"></a>
+      <a data-zoom href="../assets/project-showoff/vi%26cloudy/v6.png"><img loading="lazy" src="../assets/project-showoff/vi%26cloudy/v6.png" width="2000" height="1414" alt="Bảng dịch vụ chăm sóc toàn thân" data-en-alt="Body care menu"></a>
+      <a data-zoom href="../assets/project-showoff/vi%26cloudy/v7.png"><img loading="lazy" src="../assets/project-showoff/vi%26cloudy/v7.png" width="2000" height="1414" alt="Bảng dịch vụ chăm sóc da" data-en-alt="Skincare menu"></a>
+      <a data-zoom href="../assets/project-showoff/vi%26cloudy/cl1.png"><img loading="lazy" src="../assets/project-showoff/vi%26cloudy/cl1.png" width="368" height="662" alt="ViVi Huỳnh &amp; Cloudy · Thiết kế 08" data-en-alt="ViVi Huỳnh &amp; Cloudy · Artwork 08"></a>
+      <a data-zoom href="../assets/project-showoff/vi%26cloudy/cl2.png"><img loading="lazy" src="../assets/project-showoff/vi%26cloudy/cl2.png" width="367" height="662" alt="ViVi Huỳnh &amp; Cloudy · Thiết kế 09" data-en-alt="ViVi Huỳnh &amp; Cloudy · Artwork 09"></a>
+      <a data-zoom href="../assets/project-showoff/vi%26cloudy/cl3.png"><img loading="lazy" src="../assets/project-showoff/vi%26cloudy/cl3.png" width="920" height="851" alt="ViVi Huỳnh &amp; Cloudy · Thiết kế 10" data-en-alt="ViVi Huỳnh &amp; Cloudy · Artwork 10"></a>
     </div>
   </section>
-
-  <!-- Contact -->
-  <section id="contact">
-    <p class="section__text__p1">Get in Touch</p>
-    <h1 class="title">Contact Me</h1>
-    <div class="contact-info-upper-container">
-      <div class="contact-info-container">
-        <img src="https://raw.githubusercontent.com/hieuduke123/hieu-portfolio/master/assets/email.png" alt="Email icon"
-          class="icon contact-icon email-icon" />
-        <p><a href="mailto:hieumaitruong26@gmail.com">hieumaitruong26@gmail.com</a></p>
-      </div>
-      <div class="contact-info-container">
-        <img src="https://raw.githubusercontent.com/hieuduke123/hieu-portfolio/master/assets/linkedin.png"
-          alt="LinkedIn icon" class="icon contact-icon" />
-        <p><a href="https://www.linkedin.com/in/hieu-mai-truong/">LinkedIn</a></p>
-      </div>
-      <div class="contact-info-container">
-        <img src="https://raw.githubusercontent.com/hieuduke123/hieu-portfolio/master/assets/zalo-black.jpg"
-          alt="phonecall" class="icon contact-icon" />
-        <p>0332067464</p>
-      </div>
-
+  <section class="film pad" id="videos">
+    <div class="workbar">
+      <h2 class="display">Video</h2>
+      <p><span data-en="View counts recorded during the project.">Lượt xem ghi nhận trong thời gian thực hiện dự án.</span></p>
     </div>
+    <ol>
+      <li>
+        <a data-video href="https://drive.google.com/file/d/1yIgEX8OyWNd9V7B-fxguzNGIHmUDG19N/view">
+          <span class="micro">01</span><i aria-hidden="true"></i> <span data-en="Products &amp; services">Sản phẩm &amp; dịch vụ</span>
+        </a>
+        <div class="metrics"><span data-en="2,600 views">2.600 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/2339876706432829" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li>
+      <li>
+        <a data-video href="https://drive.google.com/file/d/1Jx7FWJpit_6IdPNbjkt6HRBcweT89wAl/view">
+          <span class="micro">02</span><i aria-hidden="true"></i> <span data-en="Products &amp; services">Sản phẩm &amp; dịch vụ</span>
+        </a>
+        <div class="metrics"><span data-en="2,100 views">2.100 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/990611043163330" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li>
+      <li>
+        <a data-video href="https://drive.google.com/file/d/14KjjelW5Vv2IfEisqD9ZdqQixOKrWYYk/view">
+          <span class="micro">03</span><i aria-hidden="true"></i> <span data-en="Products &amp; services">Sản phẩm &amp; dịch vụ</span>
+        </a>
+        <div class="metrics"><span data-en="4,700 views">4.700 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1340662297210833" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li>
+      <li>
+        <a data-video href="https://drive.google.com/file/d/1pSeZMifC_H1XiboTSysjErIkw6RaM_l0/view">
+          <span class="micro">04</span><i aria-hidden="true"></i> <span data-en="Products &amp; services">Sản phẩm &amp; dịch vụ</span>
+        </a>
+        <div class="metrics"><span data-en="2,700 views">2.700 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/9517553038297943" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li>
+      <li>
+        <a data-video href="https://drive.google.com/file/d/12iULwdVgcgRTt_0v3d6Jn-9oxOalcR6b/view">
+          <span class="micro">05</span><i aria-hidden="true"></i> <span data-en="Event">Sự kiện</span>
+        </a>
+        <div class="metrics"><span data-en="8,500 views">8.500 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1350647806205692" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li>
+      <li>
+        <a data-video href="https://drive.google.com/file/d/15sUUjA-Nh-SY-oPFrOaR2cTs_JbElJAo/view">
+          <span class="micro">06</span><i aria-hidden="true"></i> <span data-en="Event">Sự kiện</span>
+        </a>
+        <div class="metrics"><span data-en="4,100 views">4.100 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1695410104393248" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li>
+      <li>
+        <a data-video href="https://drive.google.com/file/d/1ZJ69nUajPoZUjazUw4cWtC_LQbfLdTSw/view">
+          <span class="micro">07</span><i aria-hidden="true"></i> <span data-en="Event">Sự kiện</span>
+        </a>
+        <div class="metrics"><span data-en="3,600 views">3.600 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/706424028930415" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li>
+      <li>
+        <a data-video href="https://drive.google.com/file/d/19KjAAtmgQGzcIowUTaYYRjB9VkBIUyqa/view">
+          <span class="micro">08</span><i aria-hidden="true"></i> <span data-en="Event">Sự kiện</span>
+        </a>
+        <div class="metrics"><span data-en="2,200 views">2.200 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/655165013994527" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li>
+      <li>
+        <a data-video href="https://drive.google.com/file/d/1KsD5NOJEPLr8EGi8IKTjC7p1trVW-5DV/view">
+          <span class="micro">09</span><i aria-hidden="true"></i> <span data-en="Storytelling">Kể chuyện</span>
+        </a>
+        <div class="metrics"><span data-en="5,300 views">5.300 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/449454358256055" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li>
+      <li>
+        <a data-video href="https://drive.google.com/file/d/1cDvetvhVlbHrS97am_6IEEEBNTQSxR5-/view">
+          <span class="micro">10</span><i aria-hidden="true"></i> <span data-en="Storytelling">Kể chuyện</span>
+        </a>
+        <div class="metrics"><span data-en="1,400,000 views">1.400.000 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/3700167910277278" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li>
+      <li>
+        <a data-video href="https://drive.google.com/file/d/1gowspx2Y9EwOjH4veotbL5b0e_Sik3hk/view">
+          <span class="micro">11</span><i aria-hidden="true"></i> <span data-en="Storytelling">Kể chuyện</span>
+        </a>
+        <div class="metrics"><span data-en="9,900 views">9.900 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1030857659021100" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li>
+      <li>
+        <a data-video href="https://drive.google.com/file/d/1uZcsgg4APhWxKj18LREidCHi5eq9jqWY/view">
+          <span class="micro">12</span><i aria-hidden="true"></i> <span data-en="Storytelling">Kể chuyện</span>
+        </a>
+        <div class="metrics"><span data-en="6,500 views">6.500 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1217273839866065" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li>
+    </ol>
+    <details class="channels">
+      <summary><span data-en="Social media and campaign planning">Hình ảnh từ các kênh truyền thông</span><span class="plus" aria-hidden="true"></span></summary>
+      <div><a data-zoom href="../assets/project-showoff/vici/vivi1.png"><img loading="lazy" src="../assets/project-showoff/vici/vivi1.png" width="700" height="400" alt="ViVi Huỳnh &amp; Cloudy · Kênh truyền thông 01" data-en-alt="ViVi Huỳnh &amp; Cloudy · Social channels 01"></a>
+      <a data-zoom href="../assets/project-showoff/vici/vivi2.png"><img loading="lazy" src="../assets/project-showoff/vici/vivi2.png" width="700" height="400" alt="ViVi Huỳnh &amp; Cloudy · Kênh truyền thông 02" data-en-alt="ViVi Huỳnh &amp; Cloudy · Social channels 02"></a>
+      <a data-zoom href="../assets/project-showoff/vici/vivi3.png"><img loading="lazy" src="../assets/project-showoff/vici/vivi3.png" width="700" height="400" alt="ViVi Huỳnh &amp; Cloudy · Kênh truyền thông 03" data-en-alt="ViVi Huỳnh &amp; Cloudy · Social channels 03"></a>
+      <a data-zoom href="../assets/project-showoff/vici/vivi4.png"><img loading="lazy" src="../assets/project-showoff/vici/vivi4.png" width="700" height="400" alt="ViVi Huỳnh &amp; Cloudy · Kênh truyền thông 04" data-en-alt="ViVi Huỳnh &amp; Cloudy · Social channels 04"></a></div>
+    </details>
   </section>
-  <footer>
-    <p>Copyright &#169; 2024 Đức Hiếu. All Rights Reserved.</p>
-  </footer>
-  <script src="./script.js"></script>
+  <div class="case-end">
+    <a class="line-link" href="../index.html#projects"><span data-en="All projects">Tất cả dự án</span></a>
+    <a href="./big_project.html">
+      <span class="micro"><span data-en="Next project">Dự án tiếp theo</span></span>
+      <strong>New Phoenix Club ↗</strong>
+    </a>
+  </div>
+</main>
+<footer id="contact">
+  <div class="kicker"><svg viewBox="0 0 40 40" class="spark" fill="none" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M34 6 6 34" stroke="currentColor" stroke-width="7.2"/></svg><span data-en="Contact">Liên hệ</span></div>
+  <h2><span data-en="Let’s work together!">Cùng làm dự án nhé!</span></h2>
+  <div class="addresses">
+    <div>
+      <a class="line-link" id="contact-email" href="mailto:hieumaitruong26@gmail.com">hieumaitruong26@gmail.com</a>
+      <button id="copy" aria-label="Sao chép email" data-en-label="Copy email">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2"/></svg>
+        <span role="status"></span>
+      </button>
+    </div>
+    <a class="line-link" href="tel:+84332067464">0332 067 464</a>
+  </div>
+  <div class="footer-bar">
+    <a href="#home" aria-label="Đức Hiếu"><svg class="logo" viewBox="0 0 91 40" fill="currentColor" aria-label="Đức Hiếu" role="img">
+    <g transform="translate(11 1) skewX(-14)" fill-rule="evenodd"><path d="M0 0H17Q34 0 34 19T17 38H0ZM12 10V28H16Q22 28 22 19T16 10ZM36 0h12v14h9V0h12v38H57V24h-9v14H36Z"/><path d="M-4 16H16V22H-4Z"/></g>
+    <circle cx="80" cy="32.5" r="6.5" fill="var(--red)"/>
+  </svg></a>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/hieu-mai-truong/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://www.facebook.com/profile.php?id=100030997125603" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a href="https://www.youtube.com/channel/UCpyrF9KJUp9YBBJXmbhR4BA" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a data-zoom href="../assets/zaloQR.jpg">Zalo</a>
+      <a data-zoom href="../assets/TeleQR.jpg">Telegram</a>
+    </div>
+    <a href="#home" class="micro"><span data-en="Back to top">Về đầu trang</span></a>
+  </div>
+</footer>
+<dialog aria-labelledby="pop-title">
+  <div class="modal-inside">
+    <button class="close" aria-label="Đóng" data-en-label="Close" autofocus><span></span></button>
+    <h2 id="pop-title" class="sr"></h2>
+    <div class="media"></div>
+    <div class="controls">
+      <button class="prev"><span data-en="Previous">Ảnh trước</span></button>
+      <output aria-live="polite"></output>
+      <button class="next"><span data-en="Next">Ảnh sau</span></button>
+      <a class="source" target="_blank" rel="noopener noreferrer"></a>
+    </div>
+  </div>
+</dialog>
 </body>
-
 </html>
