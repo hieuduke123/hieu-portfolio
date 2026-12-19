@@ -77,7 +77,10 @@ nav a:first-child:before{content:"";position:absolute;width:7px;height:7px;borde
 .hover-label{position:absolute;inset:50% auto auto 50%;padding:14px 22px;background:var(--paper);color:var(--ink);font-size:1rem;border-radius:40px;transform:translate(-50%,-22%);opacity:0;transition:.27s;white-space:nowrap}
 .library{border-top:1px solid #525251;padding-top:2.7vw;font-size:clamp(1.1rem,1.72vw,2rem);letter-spacing:-.045em}
 .library>span,.kicker{gap:12px}
-.library>div,.addresses,.socials{gap:clamp(28px,3.3vw,70px)}
+.addresses,.socials{gap:clamp(28px,3.3vw,70px)}
+.library>div{gap:8px clamp(22px,3vw,60px);flex-wrap:wrap}
+.library a{display:inline-flex;align-items:center;gap:.38em;min-height:44px}
+.library a [aria-hidden]{color:var(--red);font-size:.9em}
 .line-link{display:inline-block;position:relative;transition:color .3s}
 .line-link:after{content:"";position:absolute;inset:auto 0 0;height:1px;background:currentColor;transform-origin:left;transition:transform .32s}
 .about,.process{display:grid;grid-template-columns:2fr 3fr;gap:7vw;align-items:center}
@@ -172,7 +175,10 @@ nav a:first-child:before{display:none}
 .filters{gap:5px 21px}
 .filters button{font-size:.957rem;padding:4px 0}
 .project-grid{margin:32px 0 52px}
-.library{padding-top:28px}
+.library{padding-top:28px;flex-direction:column;align-items:flex-start}
+.library>div{width:100%;flex-direction:column;align-items:stretch;gap:4px}
+.library a{justify-content:space-between;min-height:50px}
+.library a:after{opacity:.35}
 .about,.process{grid-template-columns:1fr;gap:36px}
 .about figure{width:100%;max-width:none;aspect-ratio:1.25}
 .about img{object-position:center 30%}
@@ -183,7 +189,7 @@ nav a:first-child:before{display:none}
 .socials{width:100%;order:3;justify-content:space-between;gap:6px}
 footer{padding-bottom:40px}
 }
-@media(max-width:580px){.project-grid{grid-template-columns:1fr}.work-title{font-size:1.6rem}.library{flex-direction:column;align-items:flex-start}.filters{gap:8px 18px}.cover{aspect-ratio:1}}
+@media(max-width:580px){.project-grid{grid-template-columns:1fr}.work-title{font-size:1.6rem}.filters{gap:8px 18px}.cover{aspect-ratio:1}}
 @media(max-width:380px){.hero{--title:78px}.hello{font-size:.9rem}.hero h2{font-size:2.4rem}.disc{width:90px}.addresses{font-size:1rem}.actions{gap:10px}.filters{gap:6px 14px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .cover.np1 img,.cover.h1 img{object-position:50% 45%}
