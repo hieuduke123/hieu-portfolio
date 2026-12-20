@@ -80,21 +80,68 @@ if (hero && matchMedia('(pointer: fine) and (prefers-reduced-motion: no-preferen
   });
 }
 
+// Role links on the cover open the corresponding work filter.
 const filters = all('[data-filter]');
 const cards = all('.project');
-for (const button of filters) {
-  button.addEventListener('click', () => {
-    for (const item of filters) item.setAttribute('aria-pressed', String(item === button));
-    const field = button.dataset.filter;
-    for (const card of cards) card.hidden = field !== '0' && field !== card.dataset.field;
+const more = one('.more-work');
+const featuredCount = 9;
+
+function showWork(field, expanded = false) {
+  for (const button of filters) {
+    button.setAttribute('aria-pressed', String(button.dataset.filter === field));
+  }
+  cards.forEach((card, index) => {
+    card.hidden = field === 'all' ? !expanded && index >= featuredCount : card.dataset.field !== field;
   });
+  more.parentElement.hidden = field !== 'all' || cards.length <= featuredCount;
+  more.setAttribute('aria-expanded', String(expanded));
 }
 
-function showAnchor() {
-  if (location.hash === '#another' && one('#another')) one('#another').open = true;
+function workHash(field) {
+  return field === 'all' ? '#projects' : '#' + field;
 }
-window.addEventListener('hashchange', showAnchor);
-showAnchor();
+for (const button of filters) {
+  button.addEventListener('click', () => {
+    const field = button.dataset.filter;
+    showWork(field);
+    if (location.protocol !== 'file:') history.replaceState(null, '', workHash(field));
+  });
+}
+more?.addEventListener('click', () => {
+  const expand = more.getAttribute('aria-expanded') !== 'true';
+  showWork('all', expand);
+  if (expand) {
+    const nextCard = cards[featuredCount];
+    const target = nextCard.matches('a') ? nextCard : nextCard.querySelector('a');
+    target.focus({ preventScroll: true });
+    nextCard.scrollIntoView({ block: 'start' });
+  } else {
+    one('#projects').scrollIntoView();
+    filters[0].focus({ preventScroll: true });
+  }
+});
+
+function showAnchor() {
+  if (location.hash === '#another') one('#another').open = true;
+  const selected = filters.find(b => workHash(b.dataset.filter) === location.hash);
+  if (selected) {
+    showWork(selected.dataset.filter);
+    if (selected.dataset.filter !== 'all') one('#projects').scrollIntoView({behavior: 'instant'});
+  }
+}
+if (filters.length) {
+  showWork('all');
+  showAnchor();
+  window.addEventListener('hashchange', showAnchor);
+  for (const role of all('.role a')) {
+    role.addEventListener('click', event => {
+      if (role.hash === location.hash) {
+        event.preventDefault();
+        showAnchor();
+      }
+    });
+  }
+}
 
 let feedbackTimer;
 one('#copy').addEventListener('click', async () => {
@@ -131,8 +178,10 @@ function showMedia(index) {
   const isVideo = link.hasAttribute('data-video');
   previous.hidden = next.hidden = counter.hidden = group.length < 2;
   counter.textContent = (current + 1) + ' / ' + group.length;
-  title.textContent = link.querySelector('img')?.alt || link.getAttribute('aria-label') || link.textContent.trim().replace(/\s+/g, " ");
-  source.href = link.href;
+  const caption = english ? link.dataset.captionEn : link.dataset.caption;
+  viewer.classList.toggle('captioned', Boolean(caption));
+  title.textContent = caption || link.querySelector('img')?.alt || link.getAttribute('aria-label') || link.textContent.trim().replace(/\s+/g, " ");
+  source.href = link.dataset.original || link.href;
   if (isVideo) {
     const frame = document.createElement('iframe');
     frame.title = title.textContent;
@@ -140,21 +189,23 @@ function showMedia(index) {
     frame.allowFullscreen = true;
     frame.src = link.href.replace('/view', '/preview');
     media.replaceChildren(frame);
-    source.textContent = english ? 'Open in Google Drive ↗' : 'Mở trên Google Drive ↗';
+    source.textContent = english ? 'Open in Google Drive' : 'Mở trên Google Drive';
   } else {
     const photo = new Image();
     photo.src = link.href;
     photo.alt = title.textContent;
     media.replaceChildren(photo);
-    source.textContent = english ? 'Full size ↗' : 'Ảnh gốc ↗';
+    source.textContent = english ? 'Original image' : 'Xem ảnh gốc';
   }
 }
 for (const link of all('[data-video], [data-zoom]')) {
   link.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !viewer.showModal) return;
     event.preventDefault();
-    const gallery = link.closest('[data-gallery], .brands, .process-shots');
-    group = gallery && link.hasAttribute('data-zoom') ? Array.from(gallery.querySelectorAll('[data-zoom]')) : [link];
+    const video = link.hasAttribute('data-video');
+    const gallery = link.closest(video ? '[data-series]' : '[data-gallery], .brands, .process-shots');
+    const selector = video ? '[data-video]' : '[data-zoom]';
+    group = gallery ? Array.from(gallery.querySelectorAll(selector)) : [link];
     showMedia(group.indexOf(link));
     viewer.showModal();
   });

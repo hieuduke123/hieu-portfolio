@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#f6f5f0">
-  <title>Đức Hiếu — Content Creator | Portfolio</title>
-  <meta name="description" content="Mai Trương Đức Hiếu — Nội dung, thiết kế và video cho các thương hiệu giải trí, kiến trúc và làm đẹp.">
+  <title>Đức Hiếu — Video Editor, Graphic Designer &amp; Content Creator</title>
+  <meta name="description" content="Mai Trương Đức Hiếu — Dựng video, thiết kế đồ họa và sáng tạo nội dung. Xem showreel, video ngắn, chiến dịch và ấn phẩm của mình.">
   <link rel="icon" href="./portfolio/favicon.svg">
   <link rel="stylesheet" href="./portfolio/style.css">
   <script defer src="./portfolio/main.js"></script>
@@ -50,15 +50,18 @@
     <path d="M257 2q-1 24 24 26-24 1-26 26 0-24-25-26 24-1 27-26Z"/>
   </svg>
     <div class="portrait" aria-hidden="true">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" role="presentation">
-      <defs>
-        <clipPath id="silhouette">
-          <path d="M67 560L75 508 82 481 96 402Q99 374 112 365L137 354 177 337 207 323Q219 316 226 303L222 270Q204 257 199 244Q193 248 189 231Q176 197 186 201L181 178Q163 149 171 130L168 111 176 90 190 69 207 53 226 48Q237 39 258 42L268 42 286 46 303 56 312 72 323 78Q346 92 345 136L342 177Q357 168 350 204Q345 229 335 222Q328 252 335 272Q344 277 347 289Q374 316 398 324L455 342 495 354Q505 359 509 380L526 438 532 498 539 560Z"/>
-        </clipPath>
-      </defs>
-      <image href="./assets/ava.png" width="560" height="560" clip-path="url(#silhouette)" preserveAspectRatio="xMidYMid meet"/>
-    </svg>
-  </div>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 103 480 505" role="presentation">
+        <defs>
+          <clipPath id="silhouette">
+            <path clip-rule="evenodd" d="
+              M122 640L126 586Q113 578 106 558L128 512Q148 454 156 409L170 369Q158 381 140 363C103 379 116 353 87 325Q75 315 69 297L46 260Q26 249 23 224C13 187 45 159 96 170C125 182 182 185 221 177C244 172 240 147 251 149C262 149 255 187 232 199C210 210 193 208 187 229Q188 241 233 289L230 258Q229 250 237 242C236 230 244 201 267 201Q285 197 294 213Q327 213 300 252Q298 277 279 295L277 302L297 315Q305 302 336 283C368 257 308 213 281 181Q251 152 265 149Q270 147 282 160L325 193Q345 206 342 186L328 151C322 134 334 122 344 128Q349 131 353 148Q351 122 368 116C383 112 381 147 392 171C392 164 383 141 393 131Q399 124 409 128C405 147 417 158 431 176C445 194 452 239 443 267Q450 281 424 305Q410 357 369 368Q364 408 315 374L313 380Q320 461 341 586L311 590L322 640Z
+              M187 305Q202 315 208 342L211 325L197 302Q192 300 187 305Z
+              M330 322L350 322L366 300Q352 305 330 322Z"/>
+          </clipPath>
+        </defs>
+        <image href="./portfolio/work/hieu.webp" width="480" height="640" clip-path="url(#silhouette)"/>
+      </svg>
+    </div>
     <svg viewBox="0 0 390 183" class="signature" aria-hidden="true">
     <defs><filter id="ink" x="-4%" y="-5%" width="108%" height="110%" colorInterpolationFilters="sRGB">
       <feTurbulence type="fractalNoise" baseFrequency=".4" numOctaves="3" result="paper"/>
@@ -79,7 +82,11 @@
   <div class="hero-intro">
     <div class="hello"><svg viewBox="0 0 40 40" class="spark" fill="none" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M34 6 6 34" stroke="currentColor" stroke-width="7.2"/></svg> <span data-en="Hello, I’m">Xin chào, mình là</span></div>
     <h2>Đức Hiếu</h2>
-    <div class="role">Content Creator</div>
+    <div class="role">
+      <a href="#video-editor">Video Editor</a>
+      <a href="#graphic-designer">Graphic Designer</a>
+      <a href="#content-creator">Content Creator</a>
+    </div>
   </div>
   <a class="disc" data-video href="https://drive.google.com/file/d/1lTIyIs0huvg3b8sRnu3jYCaFLXz0iobU/view" aria-label="Showreel">
     <svg viewBox="0 0 144 144" class="ring" aria-hidden="true">
@@ -96,25 +103,89 @@
   </div>
 </section>
 <section class="works pad" id="projects">
+  <span class="anchor" id="video-editor"></span>
+  <span class="anchor" id="graphic-designer"></span>
+  <span class="anchor" id="content-creator"></span>
   <div class="workbar">
     <h2 class="display"><span data-en="Selected work">Dự án chọn lọc</span></h2>
-    <div class="filters" role="group" aria-label="Lĩnh vực" data-en-label="Filter by sector">
-      <button data-filter="0" aria-pressed="true"><span data-en="All">Tất cả</span></button>
-      <button data-filter="1" aria-pressed="false"><span data-en="Entertainment">Giải trí</span></button>
-      <button data-filter="2" aria-pressed="false"><span data-en="Architecture">Kiến trúc</span></button>
-      <button data-filter="3" aria-pressed="false"><span data-en="Beauty">Làm đẹp</span></button>
+    <div class="filters" role="group" aria-label="Lọc theo công việc" data-en-label="Filter by role">
+      <button data-filter="all" aria-pressed="true"><span data-en="All">Tất cả</span></button>
+      <button data-filter="video-editor" aria-pressed="false">Video Editor</button>
+      <button data-filter="graphic-designer" aria-pressed="false">Graphic Designer</button>
+      <button data-filter="content-creator" aria-pressed="false">Content Creator</button>
     </div>
   </div>
-  <div class="project-grid" aria-live="polite">
-  <a class="project" data-field="1" href="./project/big_project.html">
-      <div class="cover np1">
-        <img loading="lazy" src="./assets/project-showoff/np1.jpg" width="1080" height="1350" alt="">
-        <span class="hover-label"><span data-en="View project">Xem dự án</span></span>
-      </div>
-      <div class="work-title">New Phoenix Club<span class="plus" aria-hidden="true"></span></div>
-      <div class="work-line"><span data-en="Social content, posters &amp; motion">Nội dung, poster &amp; motion</span></div>
-    </a>
-    <a class="project" data-field="2" href="./project/Tarchitect.html">
+  <div id="work-grid" class="project-grid" aria-live="polite">
+    <article class="project item" data-field="video-editor" data-series>
+      <a data-video href="https://drive.google.com/file/d/1I4CwB7dVztqFf6GyLROsKSWQaGeXeS2o/view" data-caption="Cloud 9 Burger" data-caption-en="Cloud 9 Burger">
+        <div class="cover reel-shot cloud9">
+          <img loading="lazy" decoding="async" src="./portfolio/work/cloud9.webp" width="653" height="1160" alt="">
+          <span class="watch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z"/></svg></span>
+          <span class="count">0:22</span>
+        </div>
+        <div class="work-title"><span data-en="Cloud 9 Burger">Cloud 9 Burger</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Food reel · From grill to table">Video món ăn · Từ bếp đến bàn</span></div>
+      </a>
+      
+    </article>
+    <article class="project item" data-field="graphic-designer" data-gallery>
+      <a data-zoom href="./portfolio/work/teddy.webp" data-original="https://drive.google.com/file/d/1GO8cg9FITdkISNaBqSvoQYkHfopuvZs2/view" data-caption="Teddy Set · Hộp quà gấu nâu" data-caption-en="Teddy Set · Brown bear gift box">
+        <div class="cover art teddy">
+          <img loading="lazy" decoding="async" src="./portfolio/work/teddy.webp" width="1719" height="1720" alt="">
+          <span class="hover-label"><span data-en="View design">Xem thiết kế</span></span>
+          <span class="count"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="7" y="3" width="14" height="14" rx="2"/><path d="M3 7v12a2 2 0 0 0 2 2h12"/></svg> 6</span>
+        </div>
+        <div class="work-title"><span data-en="Draw Collection">Draw Collection</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Illustrated product photography">Minh họa trên ảnh sản phẩm</span><span data-en=" · 6 images"> · 6 ảnh</span></div>
+      </a>
+      <a hidden data-zoom href="./portfolio/work/teddy-mini.webp" data-original="https://drive.google.com/file/d/1SXuCgS-gdfSjQdRq_fTqU43dsRvcvW1P/view" data-caption="Teddy Set · Hộp quà nhỏ" data-caption-en="Teddy Set · Small gift box"></a>
+      <a hidden data-zoom href="./portfolio/work/teddy-box.webp" data-original="https://drive.google.com/file/d/1LK4e0SOq8a29F2rnBOt0FQHGhCZmABM9/view" data-caption="Teddy Set · Phụ kiện trong hộp quà" data-caption-en="Teddy Set · Gift box accessories"></a>
+      <a hidden data-zoom href="./portfolio/work/happy-birthday.webp" data-original="https://drive.google.com/file/d/1mb-d_HQeHmS4Detl1F_K_Ny4F1u6bz0v/view" data-caption="Happy Birthday · Quà sinh nhật" data-caption-en="Happy Birthday · Birthday gifts"></a>
+      <a hidden data-zoom href="./portfolio/work/bunny.webp" data-original="https://drive.google.com/file/d/1dalJnTLpMJbI69Kc0rTo8tRv7-AZqJGA/view" data-caption="Bunny · Bộ sưu tập thỏ hồng" data-caption-en="Bunny · Pink rabbit collection"></a>
+      <a hidden data-zoom href="./portfolio/work/quack.webp" data-original="https://drive.google.com/file/d/15e8BjHz1_cWK38ZK7dkB_j38eEqXIH24/view" data-caption="Quack · Bộ sưu tập vịt vàng" data-caption-en="Quack · Yellow duck collection"></a>
+    </article>
+    <article class="project item" data-field="video-editor" data-series>
+      <a data-video href="https://drive.google.com/file/d/1pfBju3b0ZKBGnZymaZJYgLkcUPfX1NX1/view" data-caption="Mưa trên lăng kính" data-caption-en="Mưa trên lăng kính">
+        <div class="cover reel-shot mua-tren-lang-kinh">
+          <img loading="lazy" decoding="async" src="./portfolio/work/mua-tren-lang-kinh.webp" width="653" height="1160" alt="">
+          <span class="watch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z"/></svg></span>
+          <span class="count">0:22</span>
+        </div>
+        <div class="work-title"><span data-en="Mưa trên lăng kính">Mưa trên lăng kính</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Music video behind the scenes · Hip-hop">Hậu trường MV · Hip-hop</span></div>
+      </a>
+      
+    </article>
+    <article class="project item" data-field="graphic-designer" data-gallery>
+      <a data-zoom href="./portfolio/work/aeon.webp" data-original="https://drive.google.com/file/d/1gJ1peKrco1eyPAo62_q2evMbscnhrByW/view" data-caption="AEON · Yêu thích sự thử thách" data-caption-en="AEON · Embracing challenges">
+        <div class="cover art aeon">
+          <img loading="lazy" decoding="async" src="./portfolio/work/aeon.webp" width="1500" height="1500" alt="">
+          <span class="hover-label"><span data-en="View design">Xem thiết kế</span></span>
+          <span class="count"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="7" y="3" width="14" height="14" rx="2"/><path d="M3 7v12a2 2 0 0 0 2 2h12"/></svg> 6</span>
+        </div>
+        <div class="work-title"><span data-en="AEON Vietnam">AEON Việt Nam</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Employer branding and culture">Truyền thông tuyển dụng và văn hóa</span><span data-en=" · 6 images"> · 6 ảnh</span></div>
+      </a>
+      <a hidden data-zoom href="./portfolio/work/aeon-dna.webp" data-original="https://drive.google.com/file/d/1KI1KPx_4OVabYjT_lDaaa39ds9UjG3hH/view" data-caption="AEON · DNA 3 in 1" data-caption-en="AEON · DNA 3 in 1"></a>
+      <a hidden data-zoom href="./portfolio/work/aeon-flexible.webp" data-original="https://drive.google.com/file/d/1f_RV2P2-D_BHo5qQOsd11_paeoeMiMP4/view" data-caption="AEON · Khi kiên trì gặp linh hoạt" data-caption-en="AEON · Persistence meets flexibility"></a>
+      <a hidden data-zoom href="./portfolio/work/aeon-people.webp" data-original="https://drive.google.com/file/d/1r22gN6aix9hAOBJLehEIZdvfr_iRepUL/view" data-caption="AEON · Câu chuyện nhân viên" data-caption-en="AEON · Employee stories"></a>
+      <a hidden data-zoom href="./portfolio/work/aeon-coaching.webp" data-original="https://drive.google.com/file/d/1n3OT8vSv_HFpyAxuRcBrZC7ZvmZoZS4d/view" data-caption="AEON · Văn hóa khai vấn" data-caption-en="AEON · Coaching culture"></a>
+      <a hidden data-zoom href="./portfolio/work/aeon-culture.webp" data-original="https://drive.google.com/file/d/1tt7wJ5zwleSLmj5KFsSjFa4sNtmHlq4i/view" data-caption="AEON · Xây dựng văn hóa khai vấn" data-caption-en="AEON · Building a coaching culture"></a>
+    </article>
+    <article class="project item" data-field="video-editor" data-series>
+      <a data-video href="https://drive.google.com/file/d/1kI4Ef0fD4DehtUJlM5E014oppu4uJx4U/view" data-caption="Uyên Coffee · Cold Brew táo" data-caption-en="Uyên Coffee · Apple Cold Brew">
+        <div class="cover reel-shot cold-brew-tao">
+          <img loading="lazy" decoding="async" src="./portfolio/work/cold-brew-tao.webp" width="653" height="1160" alt="">
+          <span class="watch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z"/></svg></span>
+          <span class="count"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="7" y="3" width="14" height="14" rx="2"/><path d="M3 7v12a2 2 0 0 0 2 2h12"/></svg> 3</span>
+        </div>
+        <div class="work-title"><span data-en="Uyên Coffee">Uyên Coffee</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Cold brew recipes">Công thức Cold Brew</span><span data-en=" · 3 videos"> · 3 video</span></div>
+      </a>
+      <a hidden data-video href="https://drive.google.com/file/d/1DCmW2CkphT3D-65n9STI6TLsIq9CX6BT/view" data-caption="Uyên Coffee · Dưa hấu" data-caption-en="Uyên Coffee · Watermelon"></a>
+      <a hidden data-video href="https://drive.google.com/file/d/1OG5yyH4iCaDqrR5THBVzFSmYW_axtq6L/view" data-caption="Uyên Coffee · Cold Brew cam" data-caption-en="Uyên Coffee · Orange Cold Brew"></a>
+    </article>
+    <a class="project" data-field="content-creator" href="./project/Tarchitect.html">
       <div class="cover t4">
         <img loading="lazy" src="./assets/project-showoff/tarchitect/t4.jpg" width="1080" height="1080" alt="">
         <span class="hover-label"><span data-en="View project">Xem dự án</span></span>
@@ -122,15 +193,76 @@
       <div class="work-title">Tar.chitect Design<span class="plus" aria-hidden="true"></span></div>
       <div class="work-line"><span data-en="Content strategy &amp; video production">Kế hoạch nội dung &amp; quay dựng</span></div>
     </a>
-    <a class="project" data-field="1" href="./project/koto.html">
-      <div class="cover k2">
-        <img loading="lazy" src="./assets/project-showoff/koto/koto2.jpg" width="1080" height="1080" alt="">
+    <a class="project" data-field="content-creator" href="./project/big_project.html">
+      <div class="cover np1">
+        <img loading="lazy" src="./assets/project-showoff/np1.jpg" width="1080" height="1350" alt="">
         <span class="hover-label"><span data-en="View project">Xem dự án</span></span>
       </div>
-      <div class="work-title">Koto Club<span class="plus" aria-hidden="true"></span></div>
-      <div class="work-line"><span data-en="Events, LED visuals &amp; video">Sự kiện, visual LED &amp; video</span></div>
+      <div class="work-title">New Phoenix Club<span class="plus" aria-hidden="true"></span></div>
+      <div class="work-line"><span data-en="Social content, posters &amp; motion">Nội dung, poster &amp; motion</span></div>
     </a>
-    <a class="project" data-field="3" href="./project/cici.html">
+    <article class="project item" data-field="video-editor" data-series>
+      <a data-video href="https://drive.google.com/file/d/1SFb47yH27I67pkA3MZFF99vu9rtArun4/view" data-caption="Tenro · Ngon mê ly" data-caption-en="Tenro · Ngon mê ly">
+        <div class="cover reel-shot tenro">
+          <img loading="lazy" decoding="async" src="./portfolio/work/tenro.webp" width="870" height="1160" alt="">
+          <span class="watch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z"/></svg></span>
+          <span class="count"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="7" y="3" width="14" height="14" rx="2"/><path d="M3 7v12a2 2 0 0 0 2 2h12"/></svg> 3</span>
+        </div>
+        <div class="work-title"><span data-en="Tenro">Tenro</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Motion poster">Motion poster</span><span data-en=" · 3 videos"> · 3 video</span></div>
+      </a>
+      <a hidden data-video href="https://drive.google.com/file/d/15d20MNqacozZ21ptmkQfQrpq1YHm6CIc/view" data-caption="Tenro · Lights On" data-caption-en="Tenro · Lights On"></a>
+      <a hidden data-video href="https://drive.google.com/file/d/1BQXCsfMiufm1SopUwRGjONXBMspCRrvz/view" data-caption="Rước đèn Trung thu" data-caption-en="Mid-Autumn Festival"></a>
+    </article>
+    <article class="project item" data-field="graphic-designer" data-gallery>
+      <a data-zoom href="./portfolio/work/sunrise.webp" data-original="https://drive.google.com/file/d/1qE9e6XLtpvl-I6vjMxFLC6UxLuMpSBcL/view" data-caption="Grand Sunrise · Kỷ niệm 3 năm" data-caption-en="Grand Sunrise · Third anniversary">
+        <div class="cover art sunrise">
+          <img loading="lazy" decoding="async" src="./portfolio/work/sunrise.webp" width="2000" height="1434" alt="">
+          <span class="hover-label"><span data-en="View design">Xem thiết kế</span></span>
+          <span class="count"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="7" y="3" width="14" height="14" rx="2"/><path d="M3 7v12a2 2 0 0 0 2 2h12"/></svg> 2</span>
+        </div>
+        <div class="work-title"><span data-en="Grand Sunrise">Grand Sunrise</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Event backdrop and banner · Summer Outing 2026">Backdrop và banner · Summer Outing 2026</span><span data-en=" · 2 images"> · 2 ảnh</span></div>
+      </a>
+      <a hidden data-zoom href="./portfolio/work/sunrise-banner.webp" data-original="https://drive.google.com/file/d/1o3k2fV21nA-JwC_tL3SERBBIZmxs--2t/view" data-caption="Grand Sunrise · Banner Summer Outing 2026" data-caption-en="Grand Sunrise · Summer Outing 2026 banner"></a>
+    </article>
+    <article class="project item" data-field="video-editor" data-series>
+      <a data-video href="https://drive.google.com/file/d/1qHE2Rhbnm4RRwZjrsa6xVRL6rT2Qisto/view" data-caption="East West" data-caption-en="East West">
+        <div class="cover wide east-west">
+          <img loading="lazy" decoding="async" src="./portfolio/work/east-west.webp" width="920" height="518" alt="">
+          <span class="watch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z"/></svg></span>
+          <span class="count">1:49</span>
+        </div>
+        <div class="work-title"><span data-en="East West">East West</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Event recap · Fire performance">Recap sự kiện · Biểu diễn lửa</span></div>
+      </a>
+      
+    </article>
+    <article class="project item" data-field="graphic-designer" data-gallery>
+      <a data-zoom href="./portfolio/work/travelthru.webp" data-original="https://drive.google.com/file/d/1sqZzwKKo_zR0tfa7XeOr2PrxpC9mTmrP/view" data-caption="TravelThru · Concert trao vé, đi về vô tư" data-caption-en="TravelThru · Concert rides">
+        <div class="cover art travelthru">
+          <img loading="lazy" decoding="async" src="./portfolio/work/travelthru.webp" width="968" height="1720" alt="">
+          <span class="hover-label"><span data-en="View design">Xem thiết kế</span></span>
+          
+        </div>
+        <div class="work-title"><span data-en="TravelThru">TravelThru</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Story design · Concert transfers">Thiết kế story · Đưa đón đi concert</span></div>
+      </a>
+      
+    </article>
+    <article class="project item" data-field="video-editor" data-series>
+      <a data-video href="https://drive.google.com/file/d/1giFGb5q5kdE6_Hc5jbzx4lgDvxgTl09f/view" data-caption="Hyson Boba Tea &amp; Cafe" data-caption-en="Hyson Boba Tea &amp; Cafe">
+        <div class="cover reel-shot hyson">
+          <img loading="lazy" decoding="async" src="./portfolio/work/hyson.webp" width="653" height="1160" alt="">
+          <span class="watch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z"/></svg></span>
+          <span class="count">0:25</span>
+        </div>
+        <div class="work-title"><span data-en="Hyson Boba Tea &amp; Cafe">Hyson Boba Tea &amp; Cafe</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Food reel · After work">Video ẩm thực · Hẹn nhau sau giờ làm</span></div>
+      </a>
+      
+    </article>
+    <a class="project" data-field="content-creator" href="./project/cici.html">
       <div class="cover c1">
         <img loading="lazy" src="./assets/project-showoff/cicibt/c1.jpg" width="1080" height="1080" alt="">
         <span class="hover-label"><span data-en="View project">Xem dự án</span></span>
@@ -138,15 +270,88 @@
       <div class="work-title">Cici Beauty &amp; Academy<span class="plus" aria-hidden="true"></span></div>
       <div class="work-line"><span data-en="Social content, design &amp; short videos">Nội dung, thiết kế &amp; video ngắn</span></div>
     </a>
-    <a class="project" data-field="1" href="./project/hclub.html">
-      <div class="cover h1">
-        <img loading="lazy" src="./assets/project-showoff/h2/hcl1.jpg" width="1080" height="1350" alt="">
+    <article class="project item" data-field="video-editor" data-series>
+      <a data-video href="https://drive.google.com/file/d/1Mb5uirs_tA0OQwlCuIpnVaTzF5_-PBXl/view" data-caption="Jemmia" data-caption-en="Jemmia">
+        <div class="cover reel-shot jemmia">
+          <img loading="lazy" decoding="async" src="./portfolio/work/jemmia.webp" width="653" height="1160" alt="">
+          <span class="watch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z"/></svg></span>
+          <span class="count">0:39</span>
+        </div>
+        <div class="work-title"><span data-en="Jemmia">Jemmia</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Brand film · Jewellery">Phim thương hiệu · Trang sức</span></div>
+      </a>
+      
+    </article>
+    <article class="project item" data-field="graphic-designer" data-gallery>
+      <a data-zoom href="./portfolio/work/indigo.webp" data-original="https://drive.google.com/file/d/1RVANYDNy6AzlBGCWDIQ9gg4vslcqMX5l/view" data-caption="Indigo Ads · Marketing trọn gói ngành F&amp;B" data-caption-en="Indigo Ads · Food and beverage marketing">
+        <div class="cover art indigo">
+          <img loading="lazy" decoding="async" src="./portfolio/work/indigo.webp" width="1720" height="968" alt="">
+          <span class="hover-label"><span data-en="View design">Xem thiết kế</span></span>
+          <span class="count"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="7" y="3" width="14" height="14" rx="2"/><path d="M3 7v12a2 2 0 0 0 2 2h12"/></svg> 3</span>
+        </div>
+        <div class="work-title"><span data-en="Indigo Ads">Indigo Ads</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Marketing services for food and beverage brands">Bộ quảng cáo dịch vụ marketing F&amp;B</span><span data-en=" · 3 images"> · 3 ảnh</span></div>
+      </a>
+      <a hidden data-zoom href="./portfolio/work/indigo-delivery.webp" data-original="https://drive.google.com/file/d/1ucrG8LfkXtnk7ZCwJ2Erg-BNoJ-DAFD4/view" data-caption="Indigo Ads · Ứng dụng đặt món" data-caption-en="Indigo Ads · Food delivery apps"></a>
+      <a hidden data-zoom href="./portfolio/work/indigo-social.webp" data-original="https://drive.google.com/file/d/1TK136nXFksFg_kzDxPJ5nPy_9qH9CamQ/view" data-caption="Indigo Ads · TikTok và Facebook" data-caption-en="Indigo Ads · TikTok and Facebook"></a>
+    </article>
+    <article class="project item" data-field="video-editor" data-series>
+      <a data-video href="https://drive.google.com/file/d/1VfsjG0ORUpQAtHdI6dPng0BhlnDJvK2X/view" data-caption="Thái VG" data-caption-en="Thái VG">
+        <div class="cover reel-shot thai-vg">
+          <img loading="lazy" decoding="async" src="./portfolio/work/thai-vg.webp" width="653" height="1160" alt="">
+          <span class="watch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z"/></svg></span>
+          <span class="count">1:00</span>
+        </div>
+        <div class="work-title"><span data-en="Thái VG">Thái VG</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Tour announcement · Hip-hop">Video giới thiệu lịch diễn · Hip-hop</span></div>
+      </a>
+      
+    </article>
+    <a class="project" data-field="content-creator" href="./project/koto.html">
+      <div class="cover k2">
+        <img loading="lazy" src="./assets/project-showoff/koto/koto2.jpg" width="1080" height="1080" alt="">
         <span class="hover-label"><span data-en="View project">Xem dự án</span></span>
       </div>
-      <div class="work-title">H2 Club<span class="plus" aria-hidden="true"></span></div>
-      <div class="work-line"><span data-en="Posters, motion &amp; event videos">Poster, motion &amp; video sự kiện</span></div>
+      <div class="work-title">Koto Club<span class="plus" aria-hidden="true"></span></div>
+      <div class="work-line"><span data-en="Events, LED visuals &amp; video">Sự kiện, visual LED &amp; video</span></div>
     </a>
-    <a class="project" data-field="3" href="./project/vivi.html">
+    <article class="project item" data-field="video-editor" data-series>
+      <a data-video href="https://drive.google.com/file/d/1QRPT79BJK2pD5S9tXqjQzM4Dld9isGEE/view" data-caption="Muse · Halloween" data-caption-en="Muse · Halloween">
+        <div class="cover reel-shot muse">
+          <img loading="lazy" decoding="async" src="./portfolio/work/muse.webp" width="653" height="1160" alt="">
+          <span class="watch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z"/></svg></span>
+          <span class="count">0:30</span>
+        </div>
+        <div class="work-title"><span data-en="Muse · Halloween">Muse · Halloween</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Nail art · From sketch to set">Nail art · Từ bản vẽ đến bộ móng</span></div>
+      </a>
+      
+    </article>
+    <article class="project item" data-field="video-editor" data-series>
+      <a data-video href="https://drive.google.com/file/d/1i64D4-23o8XtqEIAW41zh4yrzr-idXnB/view" data-caption="GAN Cube" data-caption-en="GAN Cube">
+        <div class="cover reel-shot gan">
+          <img loading="lazy" decoding="async" src="./portfolio/work/gan.webp" width="653" height="1160" alt="">
+          <span class="watch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z"/></svg></span>
+          <span class="count">0:24</span>
+        </div>
+        <div class="work-title"><span data-en="GAN Cube">GAN Cube</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Unboxing · Jurassic speedcube">Mở hộp · Rubik phiên bản Jurassic</span></div>
+      </a>
+      
+    </article>
+    <article class="project item" data-field="video-editor" data-series>
+      <a data-video href="https://drive.google.com/file/d/1YoYVDkfSkpcmNFqwbf91tKP5d-hlAEJ1/view" data-caption="Manzoku Izakaya" data-caption-en="Manzoku Izakaya">
+        <div class="cover reel-shot izakaya">
+          <img loading="lazy" decoding="async" src="./portfolio/work/izakaya.webp" width="653" height="1160" alt="">
+          <span class="watch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z"/></svg></span>
+          <span class="count">0:23</span>
+        </div>
+        <div class="work-title"><span data-en="Manzoku Izakaya">Manzoku Izakaya</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Food reel · Japanese kitchen">Video ẩm thực · Bếp Nhật</span></div>
+      </a>
+      
+    </article>
+    <a class="project" data-field="content-creator" href="./project/vivi.html">
       <div class="cover cl4">
         <img loading="lazy" src="./assets/project-showoff/vi%26cloudy/cl4.png" width="2266" height="1134" alt="">
         <span class="hover-label"><span data-en="View project">Xem dự án</span></span>
@@ -154,13 +359,96 @@
       <div class="work-title">ViVi Huỳnh &amp; Cloudy<span class="plus" aria-hidden="true"></span></div>
       <div class="work-line"><span data-en="Print design &amp; video">Ấn phẩm dịch vụ &amp; video</span></div>
     </a>
+    <article class="project item" data-field="graphic-designer" data-gallery>
+      <a data-zoom href="./portfolio/work/ielts.webp" data-original="https://drive.google.com/file/d/1YTca3AdkKWZK-4Fl8iTsSRuYWTriIoVW/view" data-caption="Lịch khai giảng IELTS tháng 4" data-caption-en="April IELTS course schedule">
+        <div class="cover art ielts">
+          <img loading="lazy" decoding="async" src="./portfolio/work/ielts.webp" width="1720" height="1720" alt="">
+          <span class="hover-label"><span data-en="View design">Xem thiết kế</span></span>
+          
+        </div>
+        <div class="work-title"><span data-en="IELTS course schedule">Lịch khai giảng IELTS</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Enrollment poster · Education">Poster tuyển sinh · Giáo dục</span></div>
+      </a>
+      
+    </article>
+    <article class="project item" data-field="video-editor" data-series>
+      <a data-video href="https://drive.google.com/file/d/1YTYGZnsZsq5TWf49tUCHvjj_CTc86LEu/view" data-caption="Nón Lá · Christmas Mood" data-caption-en="Nón Lá · Christmas Mood">
+        <div class="cover reel-shot non-la">
+          <img loading="lazy" decoding="async" src="./portfolio/work/non-la.webp" width="653" height="1160" alt="">
+          <span class="watch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z"/></svg></span>
+          <span class="count">0:14</span>
+        </div>
+        <div class="work-title"><span data-en="Nón Lá · Christmas Mood">Nón Lá · Christmas Mood</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Holiday reel · Drinks">Video mùa lễ hội · Đồ uống</span></div>
+      </a>
+      
+    </article>
+    <article class="project item" data-field="video-editor" data-series>
+      <a data-video href="https://drive.google.com/file/d/1pPNVmGosfsLDuipSpkW8WXSEYHciyClc/view" data-caption="Halloween Night" data-caption-en="Halloween Night">
+        <div class="cover reel-shot halloween">
+          <img loading="lazy" decoding="async" src="./portfolio/work/halloween.webp" width="653" height="1160" alt="">
+          <span class="watch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z"/></svg></span>
+          <span class="count">1:18</span>
+        </div>
+        <div class="work-title"><span data-en="Halloween Night">Halloween Night</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Event recap · Nightlife">Recap sự kiện · Nightlife</span></div>
+      </a>
+      
+    </article>
+    <a class="project" data-field="content-creator" href="./project/hclub.html">
+      <div class="cover h1">
+        <img loading="lazy" src="./assets/project-showoff/h2/hcl1.jpg" width="1080" height="1350" alt="">
+        <span class="hover-label"><span data-en="View project">Xem dự án</span></span>
+      </div>
+      <div class="work-title">H2 Club<span class="plus" aria-hidden="true"></span></div>
+      <div class="work-line"><span data-en="Posters, motion &amp; event videos">Poster, motion &amp; video sự kiện</span></div>
+    </a>
+    <article class="project item" data-field="graphic-designer" data-gallery>
+      <a data-zoom href="./portfolio/work/interior.webp" data-original="https://drive.google.com/file/d/1CvBa9UmQVML7s1uKUUDsEnh3sjuZtf9x/view" data-caption="Chỉnh sửa ảnh phòng khách sạn" data-caption-en="Retouched hotel room photograph">
+        <div class="cover art interior">
+          <img loading="lazy" decoding="async" src="./portfolio/work/interior.webp" width="1152" height="928" alt="">
+          <span class="hover-label"><span data-en="View design">Xem thiết kế</span></span>
+          
+        </div>
+        <div class="work-title"><span data-en="Hotel interior">Không gian lưu trú</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Retouching · Hospitality">Chỉnh sửa ảnh · Nội thất khách sạn</span></div>
+      </a>
+      
+    </article>
+    <article class="project item" data-field="video-editor" data-series>
+      <a data-video href="https://drive.google.com/file/d/1CbphCeXwyoUpZhxE82fzjLYlDwuUI_4y/view" data-caption="Gym · Thiên" data-caption-en="Gym · Thiên">
+        <div class="cover reel-shot fitness">
+          <img loading="lazy" decoding="async" src="./portfolio/work/fitness.webp" width="653" height="1160" alt="">
+          <span class="watch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z"/></svg></span>
+          <span class="count">0:32</span>
+        </div>
+        <div class="work-title"><span data-en="Gym · Thiên">Gym · Thiên</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Fitness · Training session">Thể thao · Một buổi tập</span></div>
+      </a>
+      
+    </article>
+    <article class="project item" data-field="video-editor" data-series>
+      <a data-video href="https://drive.google.com/file/d/1f25j0Eh3MzNZfrfyRlB01JWW9UjhFHuT/view" data-caption="Ruslife" data-caption-en="Ruslife">
+        <div class="cover reel-shot ruslife">
+          <img loading="lazy" decoding="async" src="./portfolio/work/ruslife.webp" width="654" height="1160" alt="">
+          <span class="watch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z"/></svg></span>
+          <span class="count">1:29</span>
+        </div>
+        <div class="work-title"><span data-en="Ruslife">Ruslife</span><span class="plus" aria-hidden="true"></span></div>
+        <div class="work-line"><span data-en="Interiors · Bathroom details">Nội thất · Phụ kiện phòng tắm</span></div>
+      </a>
+      
+    </article>
+  </div>
+  <div class="expand-row" hidden>
+    <button class="more-work" aria-controls="work-grid" aria-expanded="false"><span data-en="View all 28 projects">Xem tất cả 28 dự án</span><span data-en="Show less">Thu gọn</span><span class="plus" aria-hidden="true"></span></button>
   </div>
   <div class="library" id="portfolio">
     <span><svg viewBox="0 0 40 40" class="spark" fill="none" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M34 6 6 34" stroke="currentColor" stroke-width="7.2"/></svg><span data-en="Work archive">Kho sản phẩm</span></span>
     <div role="group" aria-label="Portfolio trên Google Drive" data-en-label="Portfolio on Google Drive">
-      <a class="line-link" href="https://drive.google.com/drive/folders/1KDhJjzv9zNC6YKJD6u2BEQAM8x8PbYV3?usp=drive_link" target="_blank" rel="noopener noreferrer"><span data-en="Full portfolio">Portfolio tổng</span><span aria-hidden="true">↗</span></a>
-      <a class="line-link" href="https://drive.google.com/drive/folders/1tHcqtJAN4S22ce_WIefgCAxMhjM2Pbr4?usp=drive_link" target="_blank" rel="noopener noreferrer"><span data-en="Video editing">Video Editor</span><span aria-hidden="true">↗</span></a>
-      <a class="line-link" href="https://drive.google.com/drive/folders/1hupeYGxlbA4b9sqCbR3FIuxOOtnshukv?usp=drive_link" target="_blank" rel="noopener noreferrer"><span data-en="Graphic design">Graphic Designer</span><span aria-hidden="true">↗</span></a>
+      <a class="line-link" href="https://drive.google.com/drive/folders/1KDhJjzv9zNC6YKJD6u2BEQAM8x8PbYV3?usp=drive_link" target="_blank" rel="noopener noreferrer"><span data-en="Full portfolio">Portfolio tổng</span></a>
+      <a class="line-link" href="https://drive.google.com/drive/folders/1tHcqtJAN4S22ce_WIefgCAxMhjM2Pbr4?usp=drive_link" target="_blank" rel="noopener noreferrer"><span data-en="Video editing">Video Editor</span></a>
+      <a class="line-link" href="https://drive.google.com/drive/folders/1hupeYGxlbA4b9sqCbR3FIuxOOtnshukv?usp=drive_link" target="_blank" rel="noopener noreferrer"><span data-en="Graphic design">Graphic Designer</span></a>
     </div>
   </div>
 </section>
@@ -169,11 +457,12 @@
   <div class="bio">
     <div class="kicker"><svg viewBox="0 0 40 40" class="spark" fill="none" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M34 6 6 34" stroke="currentColor" stroke-width="7.2"/></svg><span data-en="About me">Giới thiệu</span></div>
     <h2>Mai Trương Đức Hiếu</h2>
-    <p><span data-en="I started out in web development before moving into content creation. Whether I’m covering a live show or documenting a building taking shape, I look for the detail that makes a story worth sharing and turn it into copy, a poster or a video.">Mình bắt đầu với lập trình web rồi chuyển sang sáng tạo nội dung. Từ một đêm nhạc đến một công trình đang thành hình, mình tìm chi tiết đáng kể nhất và chọn cách thể hiện qua bài viết, poster hoặc video.</span></p>
+    <p><span data-en="I studied information technology in Da Nang and started out in web development. Now I develop concepts, design graphics and edit video. For Uyên Coffee, I follow each step of a cold brew recipe. For live shows, I look for moments that capture the rhythm of the stage and the crowd.">Mình học Công nghệ thông tin ở Đà Nẵng và bắt đầu với lập trình web. Giờ mình lên ý tưởng, thiết kế và dựng video. Với Uyên Coffee, mình theo từng bước pha một ly Cold Brew. Với một đêm diễn, mình chọn những khoảnh khắc bắt được nhịp của sân khấu và khán giả.</span></p>
     <div class="facts" id="experience">
-      <div><b>Content Creator</b><span data-en="Facebook and TikTok content, SEO articles, WordPress and Facebook ads">Nội dung Facebook, TikTok, bài SEO, WordPress và quảng cáo Facebook</span></div>
-      <div><b>Account Designer</b><span data-en="Design team coordination, scheduling, moodboards and creative reviews">Quản lý đội thiết kế, lập kế hoạch, xây dựng moodboard và duyệt ấn phẩm</span></div>
-      <div><b><span data-en="Design &amp; editing">Thiết kế &amp; dựng phim</span></b><span data-en="Photoshop, Illustrator, Canva, After Effects, Premiere and CapCut">Photoshop, Illustrator, Canva, After Effects, Premiere và CapCut</span></div>
+      <div><b>Video Creator</b><span data-en="Dapixel · Concepts, short-form editing and motion graphics for Facebook and Instagram.">Dapixel · Lên ý tưởng, dựng video ngắn và làm đồ họa chuyển động cho Facebook và Instagram.</span></div>
+      <div><b>Content Creator</b><span data-en="Tar.chitect Design, Cici Beauty, ViVi Huỳnh and Cloudy Fresh Garden · Social planning, filming, editing and design.">Tar.chitect Design, Cici Beauty, ViVi Huỳnh và Cloudy Fresh Garden · Lập kế hoạch nội dung, quay dựng và thiết kế ấn phẩm.</span></div>
+      <div><b>Account Designer</b><span data-en="Focus Group Agency · Art direction, design coordination and poster reviews for live shows.">Focus Group Agency · Định hướng hình ảnh, phân công thiết kế và duyệt poster cho các đêm diễn.</span></div>
+      <div><b><span data-en="Tools">Công cụ</span></b>Photoshop, Illustrator, After Effects, CapCut, Canva</div>
       <div><b><span data-en="Education">Học vấn</span></b><span data-en="Bachelor of Information Technology, Da Nang University of Education">Cử nhân Công nghệ thông tin, Trường Đại học Sư phạm – Đại học Đà Nẵng</span></div>
     </div>
     <div class="bio-links">
@@ -288,9 +577,9 @@
     <h2 id="pop-title" class="sr"></h2>
     <div class="media"></div>
     <div class="controls">
-      <button class="prev"><span data-en="Previous">Ảnh trước</span></button>
+      <button class="prev"><span data-en="Previous">Trước</span></button>
       <output aria-live="polite"></output>
-      <button class="next"><span data-en="Next">Ảnh sau</span></button>
+      <button class="next"><span data-en="Next">Tiếp</span></button>
       <a class="source" target="_blank" rel="noopener noreferrer"></a>
     </div>
   </div>
