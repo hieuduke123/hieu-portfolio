@@ -67,19 +67,6 @@ if (clock) {
   setInterval(tick, 1000);
 }
 
-const hero = one('.hero');
-if (hero && matchMedia('(pointer: fine) and (prefers-reduced-motion: no-preference)').matches) {
-  hero.addEventListener('pointermove', event => {
-    const rect = hero.getBoundingClientRect();
-    hero.style.setProperty('--dx', (event.clientX / rect.width - 0.5) * 15 + 'px');
-    hero.style.setProperty('--dy', ((event.clientY - rect.top) / rect.height - 0.5) * 12 + 'px');
-  });
-  hero.addEventListener('pointerleave', () => {
-    hero.style.removeProperty('--dx');
-    hero.style.removeProperty('--dy');
-  });
-}
-
 // Role links on the cover open the corresponding work filter.
 const filters = all('[data-filter]');
 const cards = all('.project');
@@ -135,6 +122,20 @@ if (filters.length) {
   window.addEventListener('hashchange', showAnchor);
   for (const role of all('.role a')) {
     role.addEventListener('click', event => {
+      if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      if (event.pointerType === 'touch' || (event.detail && matchMedia('(hover: none)').matches)) {
+        event.preventDefault();
+        const active = one('.pose.lit');
+        active?.classList.remove('lit');
+        if (active !== role) {
+          role.classList.add('lit');
+          return;
+        }
+        if (location.hash !== role.hash) {
+          location.hash = role.hash;
+          return;
+        }
+      }
       if (role.hash === location.hash) {
         event.preventDefault();
         showAnchor();
@@ -142,6 +143,10 @@ if (filters.length) {
     });
   }
 }
+
+document.addEventListener('pointerdown', e => {
+  if (!e.target.closest('.pose')) one('.pose.lit')?.classList.remove('lit');
+});
 
 let feedbackTimer;
 one('#copy').addEventListener('click', async () => {
