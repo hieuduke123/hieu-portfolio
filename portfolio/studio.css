@@ -1,0 +1,34 @@
+#slides{position:relative;isolation:isolate;touch-action:pan-y pinch-zoom}
+#portraits,#studio{transition:transform .64s cubic-bezier(.65,0,.18,1)}
+#studio{position:absolute;inset:0;transform:translateX(100%);background:#cbb9b5;overflow:hidden;isolation:isolate}
+#studio:before{content:"";position:absolute;inset:-15%;background:var(--studio-still) center/cover;filter:blur(54px);opacity:.54;z-index:-1}
+#studio video{display:block;width:100%;height:100%;object-fit:contain;mask-image:linear-gradient(90deg,transparent,black 2%,black 98%,transparent)}
+#home.studio-active #studio{transform:translateX(0)}
+#home.studio-active #portraits{transform:translateX(-100%)}
+.switch-row{display:flex;align-items:center;justify-content:center;gap:18px}
+#studio-switch,.motion{display:grid;place-items:center;cursor:pointer;color:white;background:#151514;border:none;border-radius:60px;font:bold 14px Inter,sans-serif;min-height:42px;padding:0 18px}
+#studio-switch:hover,.motion:hover{background:#bc2518}
+#studio-switch .show-people,#home.studio-active :is(.tap,.hint,.show-toy){display:none}
+#home.studio-active .show-people{display:block}
+#home:has(.trio .lit) .tap{font-size:0}
+#home:has(.trio .lit) .tap:after{content:"Chạm lại để xem";font-size:14px}
+html[lang=en] #home:has(.trio .lit) .tap:after{content:"Tap again to view"}
+#studio .motion{position:absolute;bottom:10px;right:12px;font-size:13px;width:39px;min-height:39px;padding:0;background:#141419bc}
+@media(max-width:760px){
+ .credits .switch-row{grid-column:1/-1;grid-row:2;justify-content:space-between;gap:4px}
+ .credits .switch-row :is(.tap,.hint){font-size:12px}
+ #studio-switch{font-size:13px;padding:0 15px;margin-left:auto}
+ .studio-active #studio-switch{margin:auto}
+}
+@media(min-width:651px) and (max-width:760px){
+ #home .credits{grid-template-columns:1fr auto;gap:8px;padding-block:10px}
+ #home .reel-link{grid-row:1;grid-column:2}
+}
+@media(max-width:650px){
+ #studio video{mask-image:none}
+ #studio:before{filter:blur(22px)}
+}
+@media(prefers-reduced-motion:reduce){#portraits,#studio{transition:none}}
+@media(min-width:901px){
+ #home.studio-active #slides{max-height:calc(100svh - var(--title) - 76px);min-height:320px;overflow:hidden}
+}

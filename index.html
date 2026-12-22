@@ -10,6 +10,8 @@
   <link rel="stylesheet" href="./portfolio/style.css" />
   <link rel="stylesheet" href="./portfolio/trio.css?v=6">
   <script defer src="./portfolio/main.js"></script>
+  <link rel="stylesheet" href="./portfolio/studio.css">
+  <script defer src="./portfolio/studio.js?v=2"></script>
 </head>
 <body>
 <main>
@@ -31,6 +33,8 @@
       <button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     </div>
   </header>
+  <div id="slides" role="group" aria-label="Ảnh chân dung và studio 3D" data-en-label="Portraits and 3D studio">
+  <div id="portraits">
   <div class="stage" id="profile">
     <h1><span class="sr">Đức Hiếu — Portfolio</span><svg class="letters" viewBox="0 0 929 224" preserveAspectRatio="none" aria-hidden="true" fill="currentColor" fill-rule="evenodd">
     <defs><path id="letterO" d="M0 58Q0 0 56 0T112 58V166Q112 224 56 224T0 166ZM42 52V172Q42 189 56 189T70 172V52Q70 35 56 35T42 52Z"/></defs>
@@ -179,10 +183,21 @@
         <span>Graphic Designer</span>
       </a>
   </div>
+  </div>
+  <div id="studio" inert aria-hidden="true">
+    <video muted playsinline loop preload="none" data-file="./portfolio/work/studio.mp4?v=2" aria-label="Chibi Đức Hiếu nhảy giữa các dụng cụ sáng tạo" data-en-label="Đức Hiếu jumping amid his creative tools"></video>
+    <button type="button" class="motion" aria-label="Tạm dừng hoặc phát" data-en-label="Pause or play">▶</button>
+  </div>
+  </div>
   <div class="credits">
     <strong>Đức Hiếu</strong>
+    <div class="switch-row">
     <span class="hint" data-en="Hover to reveal">Rê chuột để hiện màu</span>
     <span class="tap" data-en="Tap a portrait to explore">Chạm ảnh để chọn</span>
+    <button id="studio-switch" type="button" aria-controls="slides" aria-expanded="false">
+      <span class="show-toy">Chibi 3D &nbsp; →</span><span class="show-people" data-en="← Portraits">← Chân dung</span>
+    </button>
+    </div>
     <a class="reel-link" data-video href="https://drive.google.com/file/d/1lTIyIs0huvg3b8sRnu3jYCaFLXz0iobU/view"><i aria-hidden="true"></i>Showreel</a>
   </div>
 </section>
