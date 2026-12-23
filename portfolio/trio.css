@@ -81,15 +81,15 @@
   from{transform:translateY(6%) rotate(var(--tilt))}
   to{transform:translateY(-10%) rotate(calc(var(--tilt) + 7deg))}
 }
-.trio:has(.pose:is(.lit,:focus-visible)) .pose{--size:var(--rest)}
-.trio .pose:is(.lit,:focus-visible){--size:var(--pop);--rise:-.45vw;--reveal:1;--shade:0;--flight:running}
-.pose:is(.lit,:focus-visible) .app{transform:translate(-50%,-50%) scale(1);transition-delay:var(--delay)}
-.trio .pose:is(.lit,:focus-visible) > svg{z-index:2}
+.trio:has(.pose:is(.lit,.spotlight,:focus-visible)) .pose{--size:var(--rest)}
+.trio .pose:is(.lit,.spotlight,:focus-visible){--size:var(--pop);--rise:-.45vw;--reveal:1;--shade:0;--flight:running}
+.pose:is(.lit,.spotlight,:focus-visible) .app{transform:translate(-50%,-50%) scale(1);transition-delay:var(--delay)}
+.trio .pose:is(.lit,.spotlight,:focus-visible) > svg{z-index:2}
 @media(hover:hover){
-  .trio:has(.pose:hover) .pose{--size:var(--rest);--shade:1;--reveal:0;--rise:0px}
-  .trio:has(.pose:hover) .pose:hover{--size:var(--pop);--rise:-.45vw;--reveal:1;--shade:0;--flight:running}
-  .pose:hover .app{transform:translate(-50%,-50%) scale(1);transition-delay:var(--delay)}
-  .trio .pose:hover > svg{z-index:2}
+  .trio:where(:not(:has(.spotlight))):has(.pose:hover) .pose{--size:var(--rest);--shade:1;--reveal:0;--rise:0px}
+  .trio:where(:not(:has(.spotlight))):has(.pose:hover) .pose:hover{--size:var(--pop);--rise:-.45vw;--reveal:1;--shade:0;--flight:running}
+  :where(.trio:not(:has(.spotlight))) .pose:hover .app{transform:translate(-50%,-50%) scale(1);transition-delay:var(--delay)}
+  .trio:where(:not(:has(.spotlight))) .pose:hover > svg{z-index:2}
 }
 @media(max-width:900px){
   .trio{--pop:1.075;--rest:.81}
@@ -124,10 +124,20 @@
   z-index:0;
   transition:transform .48s cubic-bezier(.22,.86,.28,1.18) .14s,opacity .23s .14s,z-index 0s .32s;
 }
-:is(.left,.middle):is(:focus-visible,.lit) .app.extra{z-index:5;transition-delay:.14s,.14s,.42s}
+:is(.left,.middle):is(:focus-visible,.lit,.spotlight) .app.extra{z-index:5;transition-delay:.14s,.14s,.42s}
 @media(hover:hover){
-  :is(.left,.middle):hover .app.extra{z-index:5;transition-delay:.14s,.14s,.42s}
+  :where(.trio:not(:has(.spotlight))) :is(.left,.middle):hover .app.extra{z-index:5;transition-delay:.14s,.14s,.42s}
 }
 @media(prefers-reduced-motion:reduce){
   .trio :is(.left,.middle) .app.extra{transition:none;z-index:5}
+}
+
+@media(prefers-reduced-motion:no-preference){
+  #profile.signing .signature g{animation:ink-loop 1.1s var(--ease) both}
+  @keyframes ink-loop{
+    from{clip-path:inset(0 0 0 0)}
+    25%{clip-path:inset(0 0 0 100%)}
+    26%{clip-path:inset(0 100% 0 0)}
+    to{clip-path:inset(0 0 0 0)}
+  }
 }

@@ -9,6 +9,10 @@
   <link rel="icon" href="../portfolio/favicon.svg">
   <link rel="stylesheet" href="../portfolio/style.css">
   <script defer src="../portfolio/main.js"></script>
+  <link rel="stylesheet" href="../portfolio/guide.css">
+  <script defer src="../portfolio/guide.js"></script>
+  <link rel="stylesheet" href="../portfolio/samples.css">
+  <script defer src="../portfolio/samples.js"></script>
 </head>
 <body class="case" id="home">
 <header>
@@ -31,7 +35,7 @@
 <main data-gallery>
   <section class="lead paper pad" id="about1">
     <div>
-      <div class="kicker"><svg viewBox="0 0 40 40" class="spark" fill="none" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M34 6 6 34" stroke="currentColor" stroke-width="7.2"/></svg><span data-en="Architecture">Kiến trúc</span> · 02 / 06</div>
+      <div class="kicker"><svg viewBox="0 0 40 40" class="spark" fill="none" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M34 6 6 34" stroke="currentColor" stroke-width="7.2"/></svg><span data-en="Architecture">Kiến trúc</span> · 04 / 09</div>
       <h1 class="display">Tar.chitect Design</h1>
       <h2><span data-en="Content strategy &amp; video production">Kế hoạch nội dung &amp; quay dựng</span></h2>
       <p><span data-en="I worked with the 3D team to pick details that tell the story of each building, from the first render to the construction site. I planned Facebook and TikTok content, shot and edited videos on site, designed posters and ran ads.">Từ bản phối cảnh đến công trường, mình cùng đội thiết kế 3D chọn chi tiết để kể câu chuyện của từng công trình. Mình lên kế hoạch Facebook và TikTok, quay dựng tại công trình, thiết kế poster và triển khai quảng cáo.</span></p>
@@ -61,49 +65,29 @@
       <h2 class="display">Video</h2>
       <p><span data-en="View counts recorded during the project.">Lượt xem ghi nhận trong thời gian thực hiện dự án.</span></p>
     </div>
-    <ol>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/1nIN7qeDn_E-fHeZ0by0o7HHTAuBl2vwD/view">
-          <span class="micro">01</span><i aria-hidden="true"></i> <span data-en="TikTok video">Video TikTok</span>
-        </a>
+    <p class="sample-note" data-en="Hover or tap for a muted preview. Open the links below for full videos.">Rê chuột hoặc chạm để xem trước không tiếng. Chọn liên kết bên dưới để xem bản đầy đủ.</p>
+    <div class="samples">
+      <article id="featured-clip" style="scroll-margin-top:10vh">
+        <button class="sample" data-src="../portfolio/work/demo-Tarchitect0.mp4" aria-pressed="false" aria-labelledby="demo-0"><img loading="lazy" src="../portfolio/work/demo-Tarchitect0.webp" alt=""></button>
+        <h3 id="demo-0"><span data-en="TikTok video">Video TikTok</span></h3>
         <div class="metrics"><span data-en="118,900 views">118.900 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.tiktok.com/@tar.chitect/video/7328375931737738501" target="_blank" rel="noopener noreferrer">TikTok</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/138v1EFlDVE8w3Rjkc3uZyVvRwW0kqknZ/view">
-          <span class="micro">02</span><i aria-hidden="true"></i> <span data-en="TikTok video">Video TikTok</span>
-        </a>
-        <div class="metrics"><span data-en="86,500 views">86.500 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.tiktok.com/@tar.chitect/video/7390354943363796242" target="_blank" rel="noopener noreferrer">TikTok</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/11J_xM4oyDU1LhvQqKb71POjE4c66RkHI/view">
-          <span class="micro">03</span><i aria-hidden="true"></i> <span data-en="TikTok video">Video TikTok</span>
-        </a>
-        <div class="metrics"><span data-en="53,200 views">53.200 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.tiktok.com/@tar.chitect/video/7323920214339472645" target="_blank" rel="noopener noreferrer">TikTok</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/15BsE_Db5VZaNUP-GtU23rD_pmFq93iCS/view">
-          <span class="micro">04</span><i aria-hidden="true"></i> <span data-en="TikTok video">Video TikTok</span>
-        </a>
-        <div class="metrics"><span data-en="20,100 views">20.100 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.tiktok.com/@tar.chitect/video/7408901579606068488" target="_blank" rel="noopener noreferrer">TikTok</a></div>
-      </li>
-    </ol>
-    <details class="channels">
-      <summary><span data-en="Social media and campaign planning">Hình ảnh từ các kênh truyền thông</span><span class="plus" aria-hidden="true"></span></summary>
+        <button class="line-link" data-list="list-0"><span data-en="View all 4 videos">Xem tất cả 4 video</span> ↗</button>
+      </article>
+    </div>
+
+    <div class="channels">
+      <h3><span data-en="Social media and campaign planning">Hình ảnh từ các kênh truyền thông</span></h3>
       <div><a data-zoom href="../assets/project-showoff/tarchitect/tar1.jpg"><img loading="lazy" src="../assets/project-showoff/tarchitect/tar1.jpg" width="700" height="400" alt="Tar.chitect Design · Kênh truyền thông 01" data-en-alt="Tar.chitect Design · Social channels 01"></a>
       <a data-zoom href="../assets/project-showoff/tarchitect/tar2.jpg"><img loading="lazy" src="../assets/project-showoff/tarchitect/tar2.jpg" width="700" height="400" alt="Tar.chitect Design · Kênh truyền thông 02" data-en-alt="Tar.chitect Design · Social channels 02"></a>
       <a data-zoom href="../assets/project-showoff/tarchitect/tar3.jpg"><img loading="lazy" src="../assets/project-showoff/tarchitect/tar3.jpg" width="700" height="400" alt="Tar.chitect Design · Kênh truyền thông 03" data-en-alt="Tar.chitect Design · Social channels 03"></a>
       <a data-zoom href="../assets/project-showoff/tarchitect/tar4.jpg"><img loading="lazy" src="../assets/project-showoff/tarchitect/tar4.jpg" width="700" height="400" alt="Tar.chitect Design · Kênh truyền thông 04" data-en-alt="Tar.chitect Design · Social channels 04"></a></div>
-    </details>
+    </div>
   </section>
   <div class="case-end">
     <a class="line-link" href="../index.html#projects"><span data-en="All projects">Tất cả dự án</span></a>
-    <a href="./koto.html">
+    <a href="./cici.html">
       <span class="micro"><span data-en="Next project">Dự án tiếp theo</span></span>
-      <strong>Koto Club ↗</strong>
+      <strong>Cici Beauty &amp; Academy ↗</strong>
     </a>
   </div>
 </main>
@@ -147,6 +131,34 @@
       <a class="source" target="_blank" rel="noopener noreferrer"></a>
     </div>
   </div>
+</dialog>
+<dialog class="clip-list" id="list-0" aria-labelledby="group-0">
+  <header><h3 id="group-0"><span data-en="TikTok video">Video TikTok</span></h3><button aria-label="Đóng" data-en-label="Close">×</button></header>
+  <ol data-series><li>
+        <a data-video href="https://drive.google.com/file/d/1nIN7qeDn_E-fHeZ0by0o7HHTAuBl2vwD/view">
+          <span class="micro">01</span><i aria-hidden="true"></i> <span data-en="TikTok video">Video TikTok</span>
+        </a>
+        <div class="metrics"><span data-en="118,900 views">118.900 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.tiktok.com/@tar.chitect/video/7328375931737738501" target="_blank" rel="noopener noreferrer">TikTok</a></div>
+      </li><li>
+        <a data-video href="https://drive.google.com/file/d/138v1EFlDVE8w3Rjkc3uZyVvRwW0kqknZ/view">
+          <span class="micro">02</span><i aria-hidden="true"></i> <span data-en="TikTok video">Video TikTok</span>
+        </a>
+        <div class="metrics"><span data-en="86,500 views">86.500 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.tiktok.com/@tar.chitect/video/7390354943363796242" target="_blank" rel="noopener noreferrer">TikTok</a></div>
+      </li><li>
+        <a data-video href="https://drive.google.com/file/d/11J_xM4oyDU1LhvQqKb71POjE4c66RkHI/view">
+          <span class="micro">03</span><i aria-hidden="true"></i> <span data-en="TikTok video">Video TikTok</span>
+        </a>
+        <div class="metrics"><span data-en="53,200 views">53.200 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.tiktok.com/@tar.chitect/video/7323920214339472645" target="_blank" rel="noopener noreferrer">TikTok</a></div>
+      </li><li>
+        <a data-video href="https://drive.google.com/file/d/15BsE_Db5VZaNUP-GtU23rD_pmFq93iCS/view">
+          <span class="micro">04</span><i aria-hidden="true"></i> <span data-en="TikTok video">Video TikTok</span>
+        </a>
+        <div class="metrics"><span data-en="20,100 views">20.100 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.tiktok.com/@tar.chitect/video/7408901579606068488" target="_blank" rel="noopener noreferrer">TikTok</a></div>
+      </li></ol>
 </dialog>
 </body>
 </html>

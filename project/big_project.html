@@ -9,6 +9,10 @@
   <link rel="icon" href="../portfolio/favicon.svg">
   <link rel="stylesheet" href="../portfolio/style.css">
   <script defer src="../portfolio/main.js"></script>
+  <link rel="stylesheet" href="../portfolio/guide.css">
+  <script defer src="../portfolio/guide.js"></script>
+  <link rel="stylesheet" href="../portfolio/samples.css">
+  <script defer src="../portfolio/samples.js"></script>
 </head>
 <body class="case" id="home">
 <header>
@@ -31,7 +35,7 @@
 <main data-gallery>
   <section class="lead paper pad" id="about1">
     <div>
-      <div class="kicker"><svg viewBox="0 0 40 40" class="spark" fill="none" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M34 6 6 34" stroke="currentColor" stroke-width="7.2"/></svg><span data-en="Entertainment">Giải trí</span> · 01 / 06</div>
+      <div class="kicker"><svg viewBox="0 0 40 40" class="spark" fill="none" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M34 6 6 34" stroke="currentColor" stroke-width="7.2"/></svg><span data-en="Entertainment">Giải trí</span> · 07 / 09</div>
       <h1 class="display">New Phoenix Club</h1>
       <h2><span data-en="Social content, posters &amp; motion">Nội dung, poster &amp; motion</span></h2>
       <p><span data-en="Each month I built a visual theme around the club’s bookings, from the colour palette to the way each artist’s name appeared on the poster. I managed Facebook and TikTok content, animated show posters and edited highlights after each event.">Mỗi tháng, mình chọn một chủ đề hình ảnh cho lịch diễn, từ màu sắc đến cách đặt tên nghệ sĩ trên poster. Mình phụ trách nội dung Facebook, TikTok, làm poster chuyển động và dựng lại những khoảnh khắc nổi bật sau đêm diễn.</span></p>
@@ -59,70 +63,35 @@
       <h2 class="display">Video</h2>
       <p><span data-en="View counts recorded during the project.">Lượt xem ghi nhận trong thời gian thực hiện dự án.</span></p>
     </div>
-    <ol>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/1miaX1eeS_V5CagyZGXwL0pjUQoRh0-nn/view">
-          <span class="micro">01</span><i aria-hidden="true"></i> <span data-en="Motion poster">Poster chuyển động</span>
-        </a>
+    <p class="sample-note" data-en="Hover or tap for a muted preview. Open the links below for full videos.">Rê chuột hoặc chạm để xem trước không tiếng. Chọn liên kết bên dưới để xem bản đầy đủ.</p>
+    <div class="samples">
+      <article>
+        <button class="sample" data-src="../portfolio/work/demo-big_project0.mp4" aria-pressed="false" aria-labelledby="demo-0"><img loading="lazy" src="../portfolio/work/demo-big_project0.webp" alt=""></button>
+        <h3 id="demo-0"><span data-en="Motion poster">Poster chuyển động</span></h3>
         <div class="metrics"><span data-en="6,900 views">6.900 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1110939993584464" target="_blank" rel="noopener noreferrer">Facebook</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/1HrDG40goVNBRaGBFG3x89KFdjIA1Ony3/view">
-          <span class="micro">02</span><i aria-hidden="true"></i> <span data-en="Motion poster">Poster chuyển động</span>
-        </a>
-        <div class="metrics"><span data-en="4,300 views">4.300 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1086645519180547" target="_blank" rel="noopener noreferrer">Facebook</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/1pN7VOt5Gg8HU2Ncy7k0lcoDPEs6E7_xk/view">
-          <span class="micro">03</span><i aria-hidden="true"></i> <span data-en="Motion poster">Poster chuyển động</span>
-        </a>
-        <div class="metrics"><span data-en="930 views">930 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.facebook.com/newphoenixclub/videos/672674024961792" target="_blank" rel="noopener noreferrer">Facebook</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/1hISgM5Beb5qEuj5KyCe6l7n0nSsHpabD/view">
-          <span class="micro">04</span><i aria-hidden="true"></i> <span data-en="Highlights">Khoảnh khắc nổi bật</span>
-        </a>
-        <div class="metrics"><span data-en="5,500 views">5.500 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/2602561566567292" target="_blank" rel="noopener noreferrer">Facebook</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/1RM_MsgVpVnTT0d5PLYT85xUqThtRbael/view">
-          <span class="micro">05</span><i aria-hidden="true"></i> <span data-en="Highlights">Khoảnh khắc nổi bật</span>
-        </a>
+        <button class="line-link" data-list="list-0"><span data-en="View all 3 videos">Xem tất cả 3 video</span> ↗</button>
+      </article>
+      <article id="featured-clip" style="scroll-margin-top:10vh">
+        <button class="sample" data-src="../portfolio/work/demo-big_project4.mp4" aria-pressed="false" aria-labelledby="demo-4"><img loading="lazy" src="../portfolio/work/demo-big_project4.webp" alt=""></button>
+        <h3 id="demo-4"><span data-en="Highlights &amp; recap">Khoảnh khắc &amp; recap</span></h3>
         <div class="metrics"><span data-en="10,800 views">10.800 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.tiktok.com/@new_phoenix_club/video/7272545153548651794" target="_blank" rel="noopener noreferrer">TikTok</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/1kLIfjOULaJRYSok_8c07L5tV3TuspwUs/view">
-          <span class="micro">06</span><i aria-hidden="true"></i> <span data-en="Event recap">Nhìn lại đêm diễn</span>
-        </a>
-        <div class="metrics"><span data-en="1,400 views">1.400 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.facebook.com/newphoenixclub/videos/681168110220170" target="_blank" rel="noopener noreferrer">Facebook</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/1nptyNjY1TPEmfNjaa8uHRdwdhY9hjtxl/view">
-          <span class="micro">07</span><i aria-hidden="true"></i> <span data-en="Highlights">Khoảnh khắc nổi bật</span>
-        </a>
-        <div class="metrics"><span data-en="6,723 views · TikTok">6.723 lượt xem · TikTok</span><span data-en="1,400 views · Facebook">1.400 lượt xem · Facebook</span></div>
-        <div class="posts"><a class="line-link" href="https://www.tiktok.com/@new_phoenix_club/video/7285273661077064968" target="_blank" rel="noopener noreferrer">TikTok</a> <a class="line-link" href="https://www.facebook.com/newphoenixclub/videos/1770087130174415" target="_blank" rel="noopener noreferrer">Facebook</a></div>
-      </li>
-    </ol>
-    <details class="channels">
-      <summary><span data-en="Social media and campaign planning">Hình ảnh từ các kênh truyền thông</span><span class="plus" aria-hidden="true"></span></summary>
+        <button class="line-link" data-list="list-4"><span data-en="View all 4 videos">Xem tất cả 4 video</span> ↗</button>
+      </article>
+    </div>
+
+    <div class="channels">
+      <h3><span data-en="Social media and campaign planning">Hình ảnh từ các kênh truyền thông</span></h3>
       <div><a data-zoom href="../assets/project-showoff/NPC/np1.png"><img loading="lazy" src="../assets/project-showoff/NPC/np1.png" width="700" height="400" alt="Poster đêm diễn DJ Mie" data-en-alt="DJ Mie event poster"></a>
       <a data-zoom href="../assets/project-showoff/NPC/np2.png"><img loading="lazy" src="../assets/project-showoff/NPC/np2.png" width="700" height="400" alt="Poster khách mời Duy Mạnh" data-en-alt="Duy Mạnh guest poster"></a>
       <a data-zoom href="../assets/project-showoff/NPC/np3.png"><img loading="lazy" src="../assets/project-showoff/NPC/np3.png" width="700" height="400" alt="Ladies Night" data-en-alt="Ladies Night"></a>
       <a data-zoom href="../assets/project-showoff/NPC/np4.png"><img loading="lazy" src="../assets/project-showoff/NPC/np4.png" width="700" height="400" alt="Poster Tiên Moon" data-en-alt="Tiên Moon event poster"></a></div>
-    </details>
+    </div>
   </section>
   <div class="case-end">
     <a class="line-link" href="../index.html#projects"><span data-en="All projects">Tất cả dự án</span></a>
-    <a href="./Tarchitect.html">
+    <a href="./koto.html">
       <span class="micro"><span data-en="Next project">Dự án tiếp theo</span></span>
-      <strong>Tar.chitect Design ↗</strong>
+      <strong>Koto Club ↗</strong>
     </a>
   </div>
 </main>
@@ -166,6 +135,56 @@
       <a class="source" target="_blank" rel="noopener noreferrer"></a>
     </div>
   </div>
+</dialog>
+<dialog class="clip-list" id="list-0" aria-labelledby="group-0">
+  <header><h3 id="group-0"><span data-en="Motion poster">Poster chuyển động</span></h3><button aria-label="Đóng" data-en-label="Close">×</button></header>
+  <ol data-series><li>
+        <a data-video href="https://drive.google.com/file/d/1miaX1eeS_V5CagyZGXwL0pjUQoRh0-nn/view">
+          <span class="micro">01</span><i aria-hidden="true"></i> <span data-en="Motion poster">Poster chuyển động</span>
+        </a>
+        <div class="metrics"><span data-en="6,900 views">6.900 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1110939993584464" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li><li>
+        <a data-video href="https://drive.google.com/file/d/1HrDG40goVNBRaGBFG3x89KFdjIA1Ony3/view">
+          <span class="micro">02</span><i aria-hidden="true"></i> <span data-en="Motion poster">Poster chuyển động</span>
+        </a>
+        <div class="metrics"><span data-en="4,300 views">4.300 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1086645519180547" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li><li>
+        <a data-video href="https://drive.google.com/file/d/1pN7VOt5Gg8HU2Ncy7k0lcoDPEs6E7_xk/view">
+          <span class="micro">03</span><i aria-hidden="true"></i> <span data-en="Motion poster">Poster chuyển động</span>
+        </a>
+        <div class="metrics"><span data-en="930 views">930 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/newphoenixclub/videos/672674024961792" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li></ol>
+</dialog>
+<dialog class="clip-list" id="list-4" aria-labelledby="group-4">
+  <header><h3 id="group-4"><span data-en="Highlights &amp; recap">Khoảnh khắc &amp; recap</span></h3><button aria-label="Đóng" data-en-label="Close">×</button></header>
+  <ol data-series><li>
+        <a data-video href="https://drive.google.com/file/d/1hISgM5Beb5qEuj5KyCe6l7n0nSsHpabD/view">
+          <span class="micro">01</span><i aria-hidden="true"></i> <span data-en="Highlights">Khoảnh khắc nổi bật</span>
+        </a>
+        <div class="metrics"><span data-en="5,500 views">5.500 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/2602561566567292" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li><li>
+        <a data-video href="https://drive.google.com/file/d/1RM_MsgVpVnTT0d5PLYT85xUqThtRbael/view">
+          <span class="micro">02</span><i aria-hidden="true"></i> <span data-en="Highlights">Khoảnh khắc nổi bật</span>
+        </a>
+        <div class="metrics"><span data-en="10,800 views">10.800 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.tiktok.com/@new_phoenix_club/video/7272545153548651794" target="_blank" rel="noopener noreferrer">TikTok</a></div>
+      </li><li>
+        <a data-video href="https://drive.google.com/file/d/1kLIfjOULaJRYSok_8c07L5tV3TuspwUs/view">
+          <span class="micro">03</span><i aria-hidden="true"></i> <span data-en="Event recap">Nhìn lại đêm diễn</span>
+        </a>
+        <div class="metrics"><span data-en="1,400 views">1.400 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/newphoenixclub/videos/681168110220170" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li><li>
+        <a data-video href="https://drive.google.com/file/d/1nptyNjY1TPEmfNjaa8uHRdwdhY9hjtxl/view">
+          <span class="micro">04</span><i aria-hidden="true"></i> <span data-en="Highlights">Khoảnh khắc nổi bật</span>
+        </a>
+        <div class="metrics"><span data-en="6,723 views · TikTok">6.723 lượt xem · TikTok</span><span data-en="1,400 views · Facebook">1.400 lượt xem · Facebook</span></div>
+        <div class="posts"><a class="line-link" href="https://www.tiktok.com/@new_phoenix_club/video/7285273661077064968" target="_blank" rel="noopener noreferrer">TikTok</a> <a class="line-link" href="https://www.facebook.com/newphoenixclub/videos/1770087130174415" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li></ol>
 </dialog>
 </body>
 </html>

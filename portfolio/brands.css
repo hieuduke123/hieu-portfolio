@@ -1,0 +1,17 @@
+#another{min-width:0;position:relative;padding:clamp(24px,3vw,48px) 0}
+#another h3{font:600 clamp(13px,1.05vw,18px)/1.4 Inter,sans-serif;text-align:center;letter-spacing:.065em;text-transform:uppercase;padding:0 42px;margin:0 0 28px}
+.brand-motion{position:absolute;top:clamp(17px,calc(3vw - 7px),41px);right:0;border:1px solid var(--rule);border-radius:50%;width:34px;height:34px;background:white;color:#111;font:700 13px Inter}
+.brand-viewport{overflow:clip;max-width:100%;padding:6px 0}
+.brand-belt{display:flex;width:max-content;animation:brand-roll 98s linear infinite paused}
+#another .brands{display:flex;gap:clamp(10px,1vw,18px);margin:0;padding-right:clamp(10px,1vw,18px)}
+#another .brands a{display:grid;place-items:center;width:clamp(108px,10vw,164px);height:clamp(108px,10vw,164px);grid-template:100% / 100%;background:white;border-radius:16px;padding:clamp(10px,1vw,16px);box-sizing:border-box;cursor:zoom-in;transition:transform .2s}
+#another .brands img{display:block;object-fit:contain;width:100%;height:100%;min-height:0;min-width:0}
+@keyframes brand-roll{to{transform:translate3d(-50%,0,0)}}
+@media(hover:hover){
+ .brand-viewport:hover .brand-belt{animation-play-state:paused!important}
+ #another .brands a:hover{transform:translateY(-4px)}
+}
+#another.manual .brand-belt{animation:none}
+#another.manual .brand-viewport{overflow-x:auto}
+#another.manual .brands[aria-hidden]{display:none}
+#another .brands a:focus-visible{outline-offset:-3px}

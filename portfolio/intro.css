@@ -1,0 +1,49 @@
+.dh-playing{overflow:hidden}
+#dh-cut{position:fixed;inset:0;z-index:10000;color:var(--paper);isolation:isolate}
+.cut-art,.cut-poster,.cut-art:after{position:absolute;inset:0;overflow:hidden}
+.cut-art{background:#111;display:grid;place-items:center;animation:dh-tear .48s 2.43s var(--ease) forwards}
+.cut-art:after{content:"";pointer-events:none;background:url(grain.svg);opacity:.14}
+.cut-record{width:min(77vw,72svh);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;box-shadow:0 0 0 2px #444,0 15px 65px #000;background:repeating-radial-gradient(#0000 0 2px,#0008 3px 4px),conic-gradient(#141414,#555 14%,#131313 22% 50%,#555 64%,#111 72%);animation:dh-scratch 1s both}
+.cut-label{display:grid;place-items:center;width:45%;aspect-ratio:1;border-radius:50%;background:var(--red);color:#111;--red:#ff3220;outline:1px solid #111;outline-offset:-7px}
+.cut-label svg{width:74%}
+.cut-label circle{fill:var(--paper)}
+.cut-poster{background:var(--red);animation:dh-slice .28s .68s var(--ease) both}
+.cut-type{position:absolute;inset:6% 0 auto;text-align:center;font:700 24vw/.9 Condensed,Impact,sans-serif;letter-spacing:-.045em;color:#111;transform:skewY(-6deg);white-space:nowrap}
+.cut-shot{position:absolute;bottom:-12%;width:min(50vw,82svh);filter:grayscale(1) contrast(1.18) drop-shadow(5px -4px 0 var(--paper));transform-origin:50% 85%;animation:dh-hit .39s var(--beat) var(--ease) both}
+.cut-left{left:-4%;--x:-40%;rotate:-8deg}
+.cut-right{right:-11%;width:min(64vw,103svh);--x:40%;rotate:8deg}
+.cut-middle{left:50%;translate:-50%;width:min(59vw,87svh);--x:0%;filter:contrast(1.1) drop-shadow(-5px -3px 0 var(--paper))}
+.cut-tag{position:absolute;left:50%;top:65%;width:min(46vw,66svh);transform:translate(-50%,-50%) rotate(-8deg);color:var(--red);filter:drop-shadow(3px 4px 0 #111);animation:dh-write .46s 1.68s both}
+.cut-tag svg{width:100%}
+.cut-time,#dh-cut button{position:absolute;top:max(22px,env(safe-area-inset-top));font:14px Mono,monospace;background:#111;color:white;padding:10px 16px}
+.cut-time{left:4vw}
+#dh-cut button{right:4vw;border:1px solid #ffffff80;border-radius:35px}
+#dh-cut button:hover{background:white;color:#111}
+.cut-progress{position:absolute;bottom:0;left:0;right:0;height:5px;background:white;transform-origin:left;animation:dh-play 2.45s linear both}
+@keyframes dh-play{from{transform:scaleX(0)}}
+@keyframes dh-scratch{
+  0%{transform:scale(.3) rotate(-155deg)}
+  35%{transform:scale(1.08) rotate(28deg)}
+  53%{transform:scale(.97) rotate(-20deg)}
+  68%{transform:scale(1) rotate(0)}
+  100%{transform:scale(3) rotate(90deg)}
+}
+@keyframes dh-slice{from{clip-path:polygon(0 0,0 0,-35% 100%,0 100%)}to{clip-path:polygon(0 0,135% 0,100% 100%,0 100%)}}
+@keyframes dh-hit{0%{transform:translate(var(--x),65%) scale(.55);opacity:0}30%{opacity:1}66%{transform:scale(1.06)}100%{transform:none}}
+@keyframes dh-write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+@keyframes dh-tear{
+  from{clip-path:polygon(0 0,100% 0,100% 111%,78% 114%,81% 109%,44% 115%,49% 110%,0 122%)}
+  to{clip-path:polygon(0 0,100% 0,100% -11%,78% -6%,81% -10%,44% -5%,49% -10%,0 0)}
+}
+@media(max-aspect-ratio:1/1){
+  .cut-type{top:17%;font-size:24vw}
+  .cut-shot{bottom:2%;width:70vw}
+  .cut-left{left:-18%}
+  .cut-right{right:-25%;width:84vw}
+  .cut-middle{width:88vw;bottom:-5%}
+  .cut-tag{width:68vw;top:75%}
+  .cut-time,#dh-cut button{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){#dh-cut{display:none}}
+.cut-type svg{width:96%;height:min(28vw,40svh);margin:auto;fill:#111}
+@media(max-aspect-ratio:1/1){.cut-type svg{height:24svh}}

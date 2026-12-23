@@ -32,3 +32,17 @@ html[lang=en] #home:has(.trio .lit) .tap:after{content:"Tap again to view"}
 @media(min-width:901px){
  #home.studio-active #slides{max-height:calc(100svh - var(--title) - 76px);min-height:320px;overflow:hidden}
 }
+
+/* Keep the title inside the clear strip above the highest jump. */
+#studio{container-type:size}
+#studio .studio-name{
+ position:absolute;z-index:1;top:5.25%;left:50%;transform:translate(-50%,-50%);
+ font:700 4vw/1 Condensed,Inter,sans-serif;
+ font-size:min(7.1cqh,6cqw);
+ letter-spacing:-.025em;white-space:nowrap;pointer-events:none;color:#171517;
+ text-shadow:0 .035em 0 #fff5;
+}
+.studio-name span{color:var(--red)}
+@container (aspect-ratio < 3/2){
+ #studio .studio-name{top:calc(25% - 11cqw)}
+}

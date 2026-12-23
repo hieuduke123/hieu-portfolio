@@ -9,6 +9,10 @@
   <link rel="icon" href="../portfolio/favicon.svg">
   <link rel="stylesheet" href="../portfolio/style.css">
   <script defer src="../portfolio/main.js"></script>
+  <link rel="stylesheet" href="../portfolio/guide.css">
+  <script defer src="../portfolio/guide.js"></script>
+  <link rel="stylesheet" href="../portfolio/samples.css">
+  <script defer src="../portfolio/samples.js"></script>
 </head>
 <body class="case" id="home">
 <header>
@@ -31,7 +35,7 @@
 <main data-gallery>
   <section class="lead paper pad" id="about1">
     <div>
-      <div class="kicker"><svg viewBox="0 0 40 40" class="spark" fill="none" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M34 6 6 34" stroke="currentColor" stroke-width="7.2"/></svg><span data-en="Beauty">Làm đẹp</span> · 06 / 06</div>
+      <div class="kicker"><svg viewBox="0 0 40 40" class="spark" fill="none" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M34 6 6 34" stroke="currentColor" stroke-width="7.2"/></svg><span data-en="Beauty">Làm đẹp</span> · 06 / 09</div>
       <h1 class="display">ViVi Huỳnh &amp; Cloudy</h1>
       <h2><span data-en="Print design &amp; video">Ấn phẩm dịch vụ &amp; video</span></h2>
       <p><span data-en="I created content for ViVi Huỳnh Beauty and Cloudy Fresh Garden, from in-store service menus to opening invitations. The video work included event coverage and short edits for Facebook and TikTok.">Mình triển khai nội dung cho ViVi Huỳnh Beauty và Cloudy Fresh Garden, từ bảng dịch vụ ở cửa hàng tới thiệp mời khai trương. Phần video gồm những đoạn ngắn cho Facebook, TikTok và hình ảnh ghi lại sự kiện.</span></p>
@@ -62,99 +66,35 @@
       <h2 class="display">Video</h2>
       <p><span data-en="View counts recorded during the project.">Lượt xem ghi nhận trong thời gian thực hiện dự án.</span></p>
     </div>
-    <ol>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/1yIgEX8OyWNd9V7B-fxguzNGIHmUDG19N/view">
-          <span class="micro">01</span><i aria-hidden="true"></i> <span data-en="Products &amp; services">Sản phẩm &amp; dịch vụ</span>
-        </a>
-        <div class="metrics"><span data-en="2,600 views">2.600 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/2339876706432829" target="_blank" rel="noopener noreferrer">Facebook</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/1Jx7FWJpit_6IdPNbjkt6HRBcweT89wAl/view">
-          <span class="micro">02</span><i aria-hidden="true"></i> <span data-en="Products &amp; services">Sản phẩm &amp; dịch vụ</span>
-        </a>
-        <div class="metrics"><span data-en="2,100 views">2.100 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/990611043163330" target="_blank" rel="noopener noreferrer">Facebook</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/14KjjelW5Vv2IfEisqD9ZdqQixOKrWYYk/view">
-          <span class="micro">03</span><i aria-hidden="true"></i> <span data-en="Products &amp; services">Sản phẩm &amp; dịch vụ</span>
-        </a>
+    <p class="sample-note" data-en="Hover or tap for a muted preview. Open the links below for full videos.">Rê chuột hoặc chạm để xem trước không tiếng. Chọn liên kết bên dưới để xem bản đầy đủ.</p>
+    <div class="samples">
+      <article>
+        <button class="sample" data-src="../portfolio/work/demo-vivi2.mp4" aria-pressed="false" aria-labelledby="demo-2"><img loading="lazy" src="../portfolio/work/demo-vivi2.webp" alt=""></button>
+        <h3 id="demo-2"><span data-en="Products &amp; services">Sản phẩm &amp; dịch vụ</span></h3>
         <div class="metrics"><span data-en="4,700 views">4.700 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1340662297210833" target="_blank" rel="noopener noreferrer">Facebook</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/1pSeZMifC_H1XiboTSysjErIkw6RaM_l0/view">
-          <span class="micro">04</span><i aria-hidden="true"></i> <span data-en="Products &amp; services">Sản phẩm &amp; dịch vụ</span>
-        </a>
-        <div class="metrics"><span data-en="2,700 views">2.700 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/9517553038297943" target="_blank" rel="noopener noreferrer">Facebook</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/12iULwdVgcgRTt_0v3d6Jn-9oxOalcR6b/view">
-          <span class="micro">05</span><i aria-hidden="true"></i> <span data-en="Event">Sự kiện</span>
-        </a>
+        <button class="line-link" data-list="list-2"><span data-en="View all 4 videos">Xem tất cả 4 video</span> ↗</button>
+      </article>
+      <article>
+        <button class="sample" data-src="../portfolio/work/demo-vivi4.mp4" aria-pressed="false" aria-labelledby="demo-4"><img loading="lazy" src="../portfolio/work/demo-vivi4.webp" alt=""></button>
+        <h3 id="demo-4"><span data-en="Event">Sự kiện</span></h3>
         <div class="metrics"><span data-en="8,500 views">8.500 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1350647806205692" target="_blank" rel="noopener noreferrer">Facebook</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/15sUUjA-Nh-SY-oPFrOaR2cTs_JbElJAo/view">
-          <span class="micro">06</span><i aria-hidden="true"></i> <span data-en="Event">Sự kiện</span>
-        </a>
-        <div class="metrics"><span data-en="4,100 views">4.100 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1695410104393248" target="_blank" rel="noopener noreferrer">Facebook</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/1ZJ69nUajPoZUjazUw4cWtC_LQbfLdTSw/view">
-          <span class="micro">07</span><i aria-hidden="true"></i> <span data-en="Event">Sự kiện</span>
-        </a>
-        <div class="metrics"><span data-en="3,600 views">3.600 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/706424028930415" target="_blank" rel="noopener noreferrer">Facebook</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/19KjAAtmgQGzcIowUTaYYRjB9VkBIUyqa/view">
-          <span class="micro">08</span><i aria-hidden="true"></i> <span data-en="Event">Sự kiện</span>
-        </a>
-        <div class="metrics"><span data-en="2,200 views">2.200 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/655165013994527" target="_blank" rel="noopener noreferrer">Facebook</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/1KsD5NOJEPLr8EGi8IKTjC7p1trVW-5DV/view">
-          <span class="micro">09</span><i aria-hidden="true"></i> <span data-en="Storytelling">Kể chuyện</span>
-        </a>
-        <div class="metrics"><span data-en="5,300 views">5.300 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/449454358256055" target="_blank" rel="noopener noreferrer">Facebook</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/1cDvetvhVlbHrS97am_6IEEEBNTQSxR5-/view">
-          <span class="micro">10</span><i aria-hidden="true"></i> <span data-en="Storytelling">Kể chuyện</span>
-        </a>
+        <button class="line-link" data-list="list-4"><span data-en="View all 4 videos">Xem tất cả 4 video</span> ↗</button>
+      </article>
+      <article id="featured-clip" style="scroll-margin-top:10vh">
+        <button class="sample" data-src="../portfolio/work/demo-vivi9.mp4" aria-pressed="false" aria-labelledby="demo-9"><img loading="lazy" src="../portfolio/work/demo-vivi9.webp" alt=""></button>
+        <h3 id="demo-9"><span data-en="Storytelling">Kể chuyện</span></h3>
         <div class="metrics"><span data-en="1,400,000 views">1.400.000 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/3700167910277278" target="_blank" rel="noopener noreferrer">Facebook</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/1gowspx2Y9EwOjH4veotbL5b0e_Sik3hk/view">
-          <span class="micro">11</span><i aria-hidden="true"></i> <span data-en="Storytelling">Kể chuyện</span>
-        </a>
-        <div class="metrics"><span data-en="9,900 views">9.900 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1030857659021100" target="_blank" rel="noopener noreferrer">Facebook</a></div>
-      </li>
-      <li>
-        <a data-video href="https://drive.google.com/file/d/1uZcsgg4APhWxKj18LREidCHi5eq9jqWY/view">
-          <span class="micro">12</span><i aria-hidden="true"></i> <span data-en="Storytelling">Kể chuyện</span>
-        </a>
-        <div class="metrics"><span data-en="6,500 views">6.500 lượt xem</span></div>
-        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1217273839866065" target="_blank" rel="noopener noreferrer">Facebook</a></div>
-      </li>
-    </ol>
-    <details class="channels">
-      <summary><span data-en="Social media and campaign planning">Hình ảnh từ các kênh truyền thông</span><span class="plus" aria-hidden="true"></span></summary>
+        <button class="line-link" data-list="list-9"><span data-en="View all 4 videos">Xem tất cả 4 video</span> ↗</button>
+      </article>
+    </div>
+
+    <div class="channels">
+      <h3><span data-en="Social media and campaign planning">Hình ảnh từ các kênh truyền thông</span></h3>
       <div><a data-zoom href="../assets/project-showoff/vici/vivi1.png"><img loading="lazy" src="../assets/project-showoff/vici/vivi1.png" width="700" height="400" alt="ViVi Huỳnh &amp; Cloudy · Kênh truyền thông 01" data-en-alt="ViVi Huỳnh &amp; Cloudy · Social channels 01"></a>
       <a data-zoom href="../assets/project-showoff/vici/vivi2.png"><img loading="lazy" src="../assets/project-showoff/vici/vivi2.png" width="700" height="400" alt="ViVi Huỳnh &amp; Cloudy · Kênh truyền thông 02" data-en-alt="ViVi Huỳnh &amp; Cloudy · Social channels 02"></a>
       <a data-zoom href="../assets/project-showoff/vici/vivi3.png"><img loading="lazy" src="../assets/project-showoff/vici/vivi3.png" width="700" height="400" alt="ViVi Huỳnh &amp; Cloudy · Kênh truyền thông 03" data-en-alt="ViVi Huỳnh &amp; Cloudy · Social channels 03"></a>
       <a data-zoom href="../assets/project-showoff/vici/vivi4.png"><img loading="lazy" src="../assets/project-showoff/vici/vivi4.png" width="700" height="400" alt="ViVi Huỳnh &amp; Cloudy · Kênh truyền thông 04" data-en-alt="ViVi Huỳnh &amp; Cloudy · Social channels 04"></a></div>
-    </details>
+    </div>
   </section>
   <div class="case-end">
     <a class="line-link" href="../index.html#projects"><span data-en="All projects">Tất cả dự án</span></a>
@@ -204,6 +144,90 @@
       <a class="source" target="_blank" rel="noopener noreferrer"></a>
     </div>
   </div>
+</dialog>
+<dialog class="clip-list" id="list-2" aria-labelledby="group-2">
+  <header><h3 id="group-2"><span data-en="Products &amp; services">Sản phẩm &amp; dịch vụ</span></h3><button aria-label="Đóng" data-en-label="Close">×</button></header>
+  <ol data-series><li>
+        <a data-video href="https://drive.google.com/file/d/1yIgEX8OyWNd9V7B-fxguzNGIHmUDG19N/view">
+          <span class="micro">01</span><i aria-hidden="true"></i> <span data-en="Products &amp; services">Sản phẩm &amp; dịch vụ</span>
+        </a>
+        <div class="metrics"><span data-en="2,600 views">2.600 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/2339876706432829" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li><li>
+        <a data-video href="https://drive.google.com/file/d/1Jx7FWJpit_6IdPNbjkt6HRBcweT89wAl/view">
+          <span class="micro">02</span><i aria-hidden="true"></i> <span data-en="Products &amp; services">Sản phẩm &amp; dịch vụ</span>
+        </a>
+        <div class="metrics"><span data-en="2,100 views">2.100 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/990611043163330" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li><li>
+        <a data-video href="https://drive.google.com/file/d/14KjjelW5Vv2IfEisqD9ZdqQixOKrWYYk/view">
+          <span class="micro">03</span><i aria-hidden="true"></i> <span data-en="Products &amp; services">Sản phẩm &amp; dịch vụ</span>
+        </a>
+        <div class="metrics"><span data-en="4,700 views">4.700 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1340662297210833" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li><li>
+        <a data-video href="https://drive.google.com/file/d/1pSeZMifC_H1XiboTSysjErIkw6RaM_l0/view">
+          <span class="micro">04</span><i aria-hidden="true"></i> <span data-en="Products &amp; services">Sản phẩm &amp; dịch vụ</span>
+        </a>
+        <div class="metrics"><span data-en="2,700 views">2.700 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/9517553038297943" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li></ol>
+</dialog>
+<dialog class="clip-list" id="list-4" aria-labelledby="group-4">
+  <header><h3 id="group-4"><span data-en="Event">Sự kiện</span></h3><button aria-label="Đóng" data-en-label="Close">×</button></header>
+  <ol data-series><li>
+        <a data-video href="https://drive.google.com/file/d/12iULwdVgcgRTt_0v3d6Jn-9oxOalcR6b/view">
+          <span class="micro">01</span><i aria-hidden="true"></i> <span data-en="Event">Sự kiện</span>
+        </a>
+        <div class="metrics"><span data-en="8,500 views">8.500 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1350647806205692" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li><li>
+        <a data-video href="https://drive.google.com/file/d/15sUUjA-Nh-SY-oPFrOaR2cTs_JbElJAo/view">
+          <span class="micro">02</span><i aria-hidden="true"></i> <span data-en="Event">Sự kiện</span>
+        </a>
+        <div class="metrics"><span data-en="4,100 views">4.100 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1695410104393248" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li><li>
+        <a data-video href="https://drive.google.com/file/d/1ZJ69nUajPoZUjazUw4cWtC_LQbfLdTSw/view">
+          <span class="micro">03</span><i aria-hidden="true"></i> <span data-en="Event">Sự kiện</span>
+        </a>
+        <div class="metrics"><span data-en="3,600 views">3.600 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/706424028930415" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li><li>
+        <a data-video href="https://drive.google.com/file/d/19KjAAtmgQGzcIowUTaYYRjB9VkBIUyqa/view">
+          <span class="micro">04</span><i aria-hidden="true"></i> <span data-en="Event">Sự kiện</span>
+        </a>
+        <div class="metrics"><span data-en="2,200 views">2.200 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/655165013994527" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li></ol>
+</dialog>
+<dialog class="clip-list" id="list-9" aria-labelledby="group-9">
+  <header><h3 id="group-9"><span data-en="Storytelling">Kể chuyện</span></h3><button aria-label="Đóng" data-en-label="Close">×</button></header>
+  <ol data-series><li>
+        <a data-video href="https://drive.google.com/file/d/1KsD5NOJEPLr8EGi8IKTjC7p1trVW-5DV/view">
+          <span class="micro">01</span><i aria-hidden="true"></i> <span data-en="Storytelling">Kể chuyện</span>
+        </a>
+        <div class="metrics"><span data-en="5,300 views">5.300 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/449454358256055" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li><li>
+        <a data-video href="https://drive.google.com/file/d/1cDvetvhVlbHrS97am_6IEEEBNTQSxR5-/view">
+          <span class="micro">02</span><i aria-hidden="true"></i> <span data-en="Storytelling">Kể chuyện</span>
+        </a>
+        <div class="metrics"><span data-en="1,400,000 views">1.400.000 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/3700167910277278" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li><li>
+        <a data-video href="https://drive.google.com/file/d/1gowspx2Y9EwOjH4veotbL5b0e_Sik3hk/view">
+          <span class="micro">03</span><i aria-hidden="true"></i> <span data-en="Storytelling">Kể chuyện</span>
+        </a>
+        <div class="metrics"><span data-en="9,900 views">9.900 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1030857659021100" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li><li>
+        <a data-video href="https://drive.google.com/file/d/1uZcsgg4APhWxKj18LREidCHi5eq9jqWY/view">
+          <span class="micro">04</span><i aria-hidden="true"></i> <span data-en="Storytelling">Kể chuyện</span>
+        </a>
+        <div class="metrics"><span data-en="6,500 views">6.500 lượt xem</span></div>
+        <div class="posts"><a class="line-link" href="https://www.facebook.com/reel/1217273839866065" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+      </li></ol>
 </dialog>
 </body>
 </html>

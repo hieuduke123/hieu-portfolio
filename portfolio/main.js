@@ -73,12 +73,49 @@ const cards = all('.project');
 const more = one('.more-work');
 const featuredCount = 9;
 
-function showWork(field, expanded = false) {
+for (const image of all('.drive-still')) {
+  const reveal = () => image.classList.toggle('loaded', image.naturalWidth > 0);
+  image.addEventListener('load', reveal);
+  image.addEventListener('error', reveal);
+  if (image.complete) reveal();
+}
+
+const videoTypes = one('#video-types');
+const typeButtons = all('#video-types button');
+for (const button of typeButtons) {
+  button.addEventListener('click', () => {
+    showWork('video-editor', false, button.dataset.type);
+    if (location.protocol !== 'file:') {
+      history.replaceState(null, '', button.dataset.type === '1' ? '#video-editor-dapixel' : '#video-editor');
+    }
+  });
+}
+
+function showWork(field, expanded = false, type = '0') {
+  const video = field === 'video-editor';
+  videoTypes.hidden = !video;
+  one('#video-folders').hidden = !video;
+  if (video) {
+    const active = typeButtons.find(button => button.dataset.type === type);
+    one('#video-folder').href = 'https://drive.google.com/drive/folders/' + active.dataset.folder;
+  }
+  for (const button of typeButtons) {
+    button.setAttribute('aria-pressed', String(button.dataset.type === type));
+  }
+  const grid = one('#work-grid');
+  // Keep the keyboard sequence in sync with the visible category order.
+  // A Dapixel job can also belong to a genre, e.g. Beauty or Hip Hop.
+  const rank = type === '1'
+    ? card => Number(card.dataset.dapixel) || Number.MAX_SAFE_INTEGER
+    : card => Number(card.dataset.kind) || 11;
+  const ordered = video ? [...cards].sort((a, b) => rank(a) - rank(b)) : cards;
+  if (ordered.some((card, i) => grid.children[i] !== card)) grid.append(...ordered);
   for (const button of filters) {
     button.setAttribute('aria-pressed', String(button.dataset.filter === field));
   }
   cards.forEach((card, index) => {
-    card.hidden = field === 'all' ? !expanded && index >= featuredCount : card.dataset.field !== field;
+    card.hidden = field === 'all' ? !expanded && index >= featuredCount : card.dataset.field !== field ||
+      (video && type !== '0' && (type === '1' ? !card.dataset.dapixel : card.dataset.kind !== type));
   });
   more.parentElement.hidden = field !== 'all' || cards.length <= featuredCount;
   more.setAttribute('aria-expanded', String(expanded));
@@ -109,7 +146,11 @@ more?.addEventListener('click', () => {
 });
 
 function showAnchor() {
-  if (location.hash === '#another') one('#another').open = true;
+  if (location.hash === '#video-editor-dapixel') {
+    showWork('video-editor', false, '1');
+    one('#projects').scrollIntoView({behavior: 'instant'});
+    return;
+  }
   const selected = filters.find(b => workHash(b.dataset.filter) === location.hash);
   if (selected) {
     showWork(selected.dataset.filter);
@@ -166,7 +207,7 @@ one('#copy').addEventListener('click', async () => {
   feedbackTimer = setTimeout(() => { copyStatus.textContent = ''; }, 2300);
 });
 
-// Load a single Google Drive player on demand. The original links work without JS.
+// Load a single player on demand. Original links also work without JS.
 const viewer = one('dialog');
 const media = one('.media');
 const title = one('#pop-title');
@@ -188,13 +229,23 @@ function showMedia(index) {
   title.textContent = caption || link.querySelector('img')?.alt || link.getAttribute('aria-label') || link.textContent.trim().replace(/\s+/g, " ");
   source.href = link.dataset.original || link.href;
   if (isVideo) {
-    const frame = document.createElement('iframe');
-    frame.title = title.textContent;
-    frame.allow = 'autoplay; fullscreen; picture-in-picture';
-    frame.allowFullscreen = true;
-    frame.src = link.href.replace('/view', '/preview');
-    media.replaceChildren(frame);
     source.textContent = english ? 'Open in Google Drive' : 'Mở trên Google Drive';
+    const reel = link.hasAttribute('data-reel');
+    if (reel) source.textContent = english ? 'Open video' : 'Mở video';
+    if (link.dataset.local) {
+
+      const video = document.createElement('video');
+      if (reel) video.setAttribute('data-reel','');
+      video.controls = video.autoplay = video.playsInline = true;
+      video.setAttribute('aria-label', title.textContent);
+      video.addEventListener('error', () => {
+        if (!media.contains(video)) return;
+        if (reel) media.replaceChildren(source.cloneNode(true));
+        else openDrive(link);
+      }, {once:true});
+      video.src = link.dataset.local;
+      media.replaceChildren(video);
+    } else openDrive(link);
   } else {
     const photo = new Image();
     photo.src = link.href;
@@ -203,6 +254,16 @@ function showMedia(index) {
     source.textContent = english ? 'Original image' : 'Xem ảnh gốc';
   }
 }
+
+function openDrive(link) {
+  const frame = document.createElement('iframe');
+  frame.title = title.textContent;
+  frame.allow = 'autoplay; fullscreen; picture-in-picture';
+  frame.allowFullscreen = true;
+  frame.src = link.href.replace('/view', '/preview');
+  media.replaceChildren(frame);
+}
+
 for (const link of all('[data-video], [data-zoom]')) {
   link.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !viewer.showModal) return;
@@ -226,7 +287,7 @@ viewer.addEventListener('close', () => {
 previous.addEventListener('click', () => showMedia(current - 1));
 next.addEventListener('click', () => showMedia(current + 1));
 viewer.addEventListener('keydown', event => {
-  if (group.length < 2) return;
+  if (group.length < 2 || event.target.tagName === 'VIDEO') return;
   if (event.key === 'ArrowLeft') showMedia(current - 1);
   if (event.key === 'ArrowRight') showMedia(current + 1);
 });
@@ -240,3 +301,53 @@ media.addEventListener('touchend', event => {
   if (Math.abs(dx) > 55) showMedia(current + (dx > 0 ? -1 : 1));
   startX = null;
 }, {passive:true});
+
+// Keep each example with its step on touch screens and in a shared pane on desktop.
+const proofPane = one('.process-preview');
+if (proofPane) {
+  const range = proofPane.closest('.process-range');
+  const steps = all('.process-step');
+  const proofs = all('.process-step .process-shots');
+  const desktop = matchMedia('(min-width:761px) and (hover:hover) and (pointer:fine)');
+  const selectStep = index => {
+    if (!desktop.matches) return;
+    steps.forEach((row, i) => {
+      row.classList.toggle('current', i === index);
+      row.querySelector('button').setAttribute('aria-pressed', String(i === index));
+      proofs[i].hidden = i !== index;
+    });
+  };
+  steps.forEach((row, index) => {
+    for (const event of ['pointerenter','focusin','click']) {
+      row.addEventListener(event, () => selectStep(index));
+    }
+  });
+  function layoutProofs() {
+    proofPane.parentElement.classList.toggle('pinned', desktop.matches);
+    steps.forEach((row, i) => {
+      (desktop.matches ? proofPane : row).append(proofs[i]);
+      proofs[i].hidden = false;
+      row.classList.remove('current');
+      const button = row.querySelector('button');
+      button.disabled = !desktop.matches;
+      button.removeAttribute('aria-pressed');
+    });
+    selectStep(-1);
+  }
+  const clearPreview = () => selectStep(-1);
+  range.addEventListener('pointerleave', clearPreview);
+  range.addEventListener('focusout', event => {
+    if (!range.contains(event.relatedTarget)) clearPreview();
+  });
+  // Scrolling can move the section away from a stationary pointer.
+  let pointerY = null;
+  range.addEventListener('pointermove', event => { pointerY = event.clientY; });
+  window.addEventListener('scroll', () => {
+    if (!desktop.matches || !range.querySelector('.current')) return;
+    const {top, bottom} = range.getBoundingClientRect();
+    if (bottom <= 0 || top >= innerHeight ||
+        (pointerY !== null && (pointerY < top || pointerY >= bottom))) clearPreview();
+  }, {passive:true});
+  desktop.addEventListener('change', layoutProofs);
+  layoutProofs();
+}

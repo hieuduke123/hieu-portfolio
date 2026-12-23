@@ -1,0 +1,13 @@
+#mini-guide{position:fixed;inset:auto 1.3vw max(14px,env(safe-area-inset-bottom)) auto;z-index:30;display:flex;align-items:flex-end;flex-direction:row-reverse;pointer-events:none;max-width:94vw;animation:guide-in .45s cubic-bezier(.22,.86,.32,1.24)}
+#mini-guide.from-left{left:1.3vw;right:auto;flex-direction:row}
+#mini-guide img{width:clamp(84px,8vw,130px);height:auto;filter:drop-shadow(0 4px 5px #0003)}
+#mini-guide div{position:relative;margin-bottom:32px;padding:15px 36px 15px 17px;border-radius:20px 20px 4px 20px;background:#fffdf6;color:#181817;border:1px solid #15151522;box-shadow:0 5px 22px #0002;max-width:258px;font:500 15px/1.42 Inter,sans-serif;letter-spacing:-.02em}
+#mini-guide.from-left div{border-radius:20px 20px 20px 4px}
+#mini-guide button{position:absolute;right:0;top:0;width:36px;height:36px;pointer-events:auto;font:22px/1 Inter,sans-serif;color:#675e55}
+#mini-guide button:hover{color:var(--red)}
+@keyframes guide-in{from{opacity:0;transform:translateY(65%) scale(.85)}to{opacity:1;transform:none}}
+@media(max-width:760px),(max-height:550px){
+ #mini-guide img{width:70px}
+ #mini-guide div{margin-bottom:7px;font-size:14px;padding:10px 32px 10px 13px;max-width:min(220px,70vw)}
+}
+@media(prefers-reduced-motion:reduce){#mini-guide{animation:none}}
