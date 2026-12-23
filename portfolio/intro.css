@@ -35,15 +35,37 @@
   from{clip-path:polygon(0 0,100% 0,100% 111%,78% 114%,81% 109%,44% 115%,49% 110%,0 122%)}
   to{clip-path:polygon(0 0,100% 0,100% -11%,78% -6%,81% -10%,44% -5%,49% -10%,0 0)}
 }
-@media(max-aspect-ratio:1/1){
-  .cut-type{top:17%;font-size:24vw}
-  .cut-shot{bottom:2%;width:70vw}
-  .cut-left{left:-18%}
-  .cut-right{right:-25%;width:84vw}
-  .cut-middle{width:88vw;bottom:-5%}
-  .cut-tag{width:68vw;top:75%}
-  .cut-time,#dh-cut button{font-size:12px}
-}
 @media(prefers-reduced-motion:reduce){#dh-cut{display:none}}
 .cut-type svg{width:96%;height:min(28vw,40svh);margin:auto;fill:#111}
-@media(max-aspect-ratio:1/1){.cut-type svg{height:24svh}}
+@media(max-aspect-ratio:1/1){
+  .cut-type{top:max(84px,18%);transform:skewY(-4deg)}
+  .cut-type svg{width:91%;height:min(31vw,21svh)}
+  .cut-shot{width:min(63vw,47svh);bottom:6%}
+  .cut-left{left:-9%;rotate:-5deg}
+  .cut-right{right:-13%;width:min(71vw,53svh);rotate:5deg}
+  .cut-middle{width:min(81vw,53svh);bottom:-4%}
+  .cut-tag{color:var(--paper);width:min(52vw,35svh);top:calc(max(84px,18%) + min(31vw,21svh));filter:drop-shadow(2px 3px 0 #111)}
+  .cut-time,#dh-cut button{font-size:clamp(10px,3vw,13px);padding:10px 13px}
+}
+@media(max-aspect-ratio:1/1){
+  .cut-poster:after{content:"";position:absolute;inset:auto 0 0;height:16%;background:linear-gradient(transparent,#111 70%);pointer-events:none}
+}
+@media(min-aspect-ratio:1/1) and (max-height:550px) and (orientation:landscape){
+  .cut-type{inset:36% auto auto 3%;width:45%}
+  .cut-type svg{width:100%;height:14vw;max-height:28svh}
+  .cut-tag{left:26%;width:25vw;top:66%;color:var(--paper)}
+  .cut-shot{bottom:-6%;width:26vw}
+  .cut-left{left:47%}
+  .cut-right{right:-5%;width:30vw}
+  .cut-middle{left:74%;width:min(35vw,65svh)}
+  .cut-time,#dh-cut button{top:12px;font-size:11px;padding:8px 12px}
+}
+@media(min-aspect-ratio:2/3) and (max-aspect-ratio:1/1) and (orientation:portrait){
+  .cut-type{top:max(91px,13%)}
+  .cut-type svg{height:18svh}
+  .cut-tag{top:calc(max(91px,13%) + 18svh);width:30svh}
+  .cut-shot{bottom:3%}
+  .cut-left{left:0;width:41svh}
+  .cut-right{right:-3%;width:47svh}
+  .cut-middle{bottom:-6%;width:48svh}
+}
